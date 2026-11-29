@@ -1,21 +1,21 @@
 # Trending Project Ideas
 
-**Week of 2026-11-22** | [About this project](ABOUT.md)
+**Week of 2026-11-29** | [About this project](ABOUT.md)
 
 ---
 
 > **What's new this week**
 >
-> Svelte and frontend framework modernization have surged to the top, displacing some observability and media transformation themes from last week—developers prioritize build performance and developer experience. AI orchestration frameworks (LangChain, txtai) now dominate over individual media tools, reflecting broader shift toward agentic systems. Workflow automation (n8n) persists with increased focus on scale and cost management. Security scanning remains steady but has shifted focus from infrastructure scanning toward secrets and supply chain visibility (Grype, Syft).
+> Rust's momentum has surged significantly, now spanning data, editors, and observability tools rather than infrastructure alone. Frontend performance-first frameworks (Svelte, Astro) remain dominant but have consolidated focus around build tooling and developer experience. Workflow orchestration platforms have matured into enterprise-grade infrastructure with integrated AI, moving beyond n8n to multi-tool ecosystems (Plane, Cal.com). AI infrastructure themes persist but now emphasize modular, self-hosted stacks over individual model libraries—LangChain agent orchestration and transformer composition are replacing monolithic solutions.
 
 ---
 
 ## Trending Topics
 
 
-### Frontend framework modernization and performance
+### Frontend performance-first frameworks and tooling
 
-New generation JavaScript frameworks (Svelte, Astro) and build tools prioritize developer experience, build performance, and content-first architecture. These replace heavier frameworks with leaner, faster alternatives emphasizing server-side rendering and minimal JavaScript.
+Svelte, Astro, and Vite dominate as developers prioritize minimal JavaScript, server-first rendering, and sub-second build times over framework features. The shift reflects growing impatience with legacy bundle bloat and developer friction in hot-reload cycles.
 
 <details>
 <summary>Supporting repos (3)</summary>
@@ -31,9 +31,9 @@ New generation JavaScript frameworks (Svelte, Astro) and build tools prioritize 
 </details>
 
 
-### Workflow automation and orchestration at scale
+### Workflow orchestration and low-code automation at enterprise scale
 
-Low-code platforms (n8n, Windmill) and orchestration tools enable teams to compose and execute business logic without custom backend development. Integration depth (400+ connectors) and AI-native features now define competitive platforms.
+n8n, Plane, and Cal.com lead a consolidation of automation platforms offering 400+ integrations, native AI, and self-hosting for teams building business logic without backend overhead. The trend shows workflow platforms moving from niche to critical infrastructure.
 
 <details>
 <summary>Supporting repos (3)</summary>
@@ -49,9 +49,9 @@ Low-code platforms (n8n, Windmill) and orchestration tools enable teams to compo
 </details>
 
 
-### Self-hosted remote access and infrastructure observability
+### Open-source parity with commercial infrastructure tools
 
-Open-source alternatives to commercial remote desktop and management tools (RustDesk) continue to mature, enabling enterprises to avoid vendor lock-in. Companion infrastructure tools provide visibility into network and system health.
+RustDesk, Paperless-ngx, and Caddy demonstrate mature alternatives to proprietary vendors (TeamViewer, Evernote, traditional web servers), enabling enterprises to avoid lock-in through self-hosting. Security certifications and production stability now rival commercial products.
 
 <details>
 <summary>Supporting repos (3)</summary>
@@ -59,47 +59,47 @@ Open-source alternatives to commercial remote desktop and management tools (Rust
 
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
 
-- [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker)
+- [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)
 
-- [coder/coder](https://github.com/coder/coder)
-
-
-</details>
-
-
-### AI frameworks, semantic search, and language model orchestration
-
-Python-based AI frameworks (transformers, diffusers, txtai, langchain) provide modular building blocks for LLM applications, semantic retrieval, and generative model pipelines. These tools lower the barrier to productionizing AI without cloud dependencies.
-
-<details>
-<summary>Supporting repos (4)</summary>
-
-
-- [huggingface/transformers](https://github.com/huggingface/transformers)
-
-- [huggingface/diffusers](https://github.com/huggingface/diffusers)
-
-- [neuml/txtai](https://github.com/neuml/txtai)
-
-- [langchain-ai/langchain](https://github.com/langchain-ai/langchain)
+- [caddyserver/caddy](https://github.com/caddyserver/caddy)
 
 
 </details>
 
 
-### Security scanning, secrets detection, and supply chain visibility
+### AI infrastructure: transformers, semantic search, and agent orchestration
 
-Specialized tooling for vulnerability detection (Grype), software composition analysis (Syft), and policy-as-code templates (Nuclei) enable shift-left security and automated compliance. These tools integrate into CI/CD to catch issues before production.
+Hugging Face transformers, LangChain, and emerging embeddings ecosystems enable production AI without cloud vendor dependency. Teams are building modular, cost-conscious AI stacks with composable models and retrieval pipelines.
 
 <details>
 <summary>Supporting repos (3)</summary>
 
 
-- [anchore/grype](https://github.com/anchore/grype)
+- [huggingface/transformers](https://github.com/huggingface/transformers)
 
-- [anchore/syft](https://github.com/anchore/syft)
+- [langchain-ai/langchain](https://github.com/langchain-ai/langchain)
 
-- [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates)
+- [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM)
+
+
+</details>
+
+
+### Rust for high-performance systems, data processing, and observability
+
+Polars, Helix, Nushell, and Bottom reflect Rust's expanding reach into data processing, terminal interfaces, and system tools—replacing Python and C++ incumbents with memory safety and native performance. The ecosystem now spans from analytics to shells.
+
+<details>
+<summary>Supporting repos (4)</summary>
+
+
+- [pola-rs/polars](https://github.com/pola-rs/polars)
+
+- [helix-editor/helix](https://github.com/helix-editor/helix)
+
+- [nushell/nushell](https://github.com/nushell/nushell)
+
+- [ClementTsang/bottom](https://github.com/ClementTsang/bottom)
 
 
 </details>
@@ -114,89 +114,89 @@ Specialized tooling for vulnerability detection (Grype), software composition an
 
 
 
-#### Frontend framework modernization and performance
+#### Frontend performance-first frameworks and tooling
 
 
-##### Svelte Component Performance Profiler and Registry
+##### Svelte Component Interaction Heat Map Generator
 
-Build a Svelte plugin that automatically instruments components with render-time metrics, interaction latency, and bundle size impact. Generate a visual component registry showing performance degradation over time and flag regressions in pull requests.
+Build a Vite plugin that instruments Svelte components to automatically capture interaction patterns (click frequency, scroll depth, hover duration) and generates a visual heat map overlay. Export data as JSON to identify over-engineered or dead components and suggest performance optimizations.
 
-**Why now:** Svelte is trending at the top of this week's rankings; developers need visibility into component performance as reactive frameworks scale.
+**Why now:** Svelte's reactivity model benefits from interaction telemetry to guide developers toward components worth optimizing.
 
-**Stack hints:** `Svelte`, `Vite`, `TypeScript`, `SQLite`
-
-
-##### Astro Island Lazy-Loading Optimizer
-
-Create a TypeScript tool that analyzes Astro island definitions and automatically suggests optimal lazy-loading strategies based on viewport position and interaction patterns. Output a report with estimated Core Web Vitals improvements.
-
-**Why now:** Astro emphasizes static-first architecture with islands; teams need guidance on when to defer hydration to maximize performance.
-
-**Stack hints:** `TypeScript`, `Astro SDK`, `Lighthouse API`, `click`
+**Stack hints:** `Svelte`, `Vite`, `TypeScript`, `d3.js`
 
 
+##### Astro Content Routing Performance Advisor
 
+Create a TypeScript CLI that analyzes Astro content collections and routes, predicting Core Web Vitals before deployment by simulating static vs. island hydration strategies. Output a report recommending which routes should be static, hybrid, or fully hydrated.
 
+**Why now:** Astro's island architecture requires deliberate hydration strategy; developers need automated guidance to avoid unnecessary JavaScript shipping.
 
-
-#### Workflow automation and orchestration at scale
-
-
-##### Workflow Execution Replay and Debugging Sandbox
-
-Build a lightweight CLI that records n8n workflow executions (inputs, state, outputs) and allows developers to replay failed workflows step-by-step with breakpoint support. Export execution traces as JSON for analysis.
-
-**Why now:** n8n is trending; production workflows need debugging capabilities beyond logs—replay and inspection accelerate root-cause analysis.
-
-**Stack hints:** `TypeScript`, `n8n SDK`, `SQLite`, `click`
+**Stack hints:** `TypeScript`, `Astro API`, `lighthouse-ci`, `node-postgres`
 
 
 
 
 
 
-#### Self-hosted remote access and infrastructure observability
+#### Workflow orchestration and low-code automation at enterprise scale
 
 
-##### RustDesk Session Encryption and Key Rotation Auditor
+##### Workflow Execution State Snapshots and Rewind Tool
 
-Develop a Rust CLI that inspects active RustDesk sessions, verifies encryption protocols and key agreement algorithms, and flags outdated or weak configurations. Generate compliance reports for SOC 2 or FedRAMP audits.
+Build a lightweight CLI for n8n that records workflow execution state at each node (inputs, outputs, errors) and allows developers to replay failed workflows with breakpoint inspection, variable modification, and re-execution from any step. Export traces as JSON for analysis.
 
-**Why now:** RustDesk is trending as a TeamViewer alternative; compliance teams need cryptographic visibility into remote sessions for security certification.
+**Why now:** n8n workflows at scale need debugging parity with traditional code; replay-and-inspect significantly accelerates root-cause analysis.
 
-**Stack hints:** `Rust`, `RustDesk API`, `OpenSSL`, `serde`
-
-
-
-
-
-
-#### AI frameworks, semantic search, and language model orchestration
-
-
-##### LangChain Agent Memory Profiler and Optimization Suite
-
-Create a Python wrapper for LangChain agents that tracks memory usage across conversation turns, identifies token bloat in context windows, and suggests optimization strategies (chunking, summarization, pruning). Export profiles as Parquet for analysis.
-
-**Why now:** LangChain is trending for orchestrating LLM agents; long-running conversations exhaust token limits—profiling enables cost and latency optimization.
-
-**Stack hints:** `Python`, `LangChain`, `tiktoken`, `Pandas`
+**Stack hints:** `TypeScript`, `n8n SDK`, `SQLite`, `yargs`
 
 
 
 
 
 
-#### Security scanning, secrets detection, and supply chain visibility
+#### Open-source parity with commercial infrastructure tools
 
 
-##### Software Bill of Materials (SBOM) Drift Detector
+##### RustDesk Session Encryption Auditor and Compliance Reporter
 
-Create a TypeScript CLI that compares SBOMs generated by Syft across builds, detecting introduced or removed dependencies, version changes, and new vulnerabilities using Grype. Fail CI/CD if unexplained dependencies are added.
+Build a Rust CLI that connects to RustDesk sessions, verifies TLS versions and cipher suites in use, flags weak cryptography, and generates audit reports for SOC 2 and FedRAMP compliance. Export findings as structured data for security teams.
 
-**Why now:** Syft and Grype are trending for supply chain visibility; teams need automated detection of unexpected dependency changes in CI/CD.
+**Why now:** RustDesk adoption in enterprise requires cryptographic transparency; compliance teams need automated verification of encryption standards.
 
-**Stack hints:** `TypeScript`, `Syft SDK`, `Grype SDK`, `node-json-diff`
+**Stack hints:** `Rust`, `RustDesk API`, `openssl`, `serde_json`
+
+
+
+
+
+
+#### AI infrastructure: transformers, semantic search, and agent orchestration
+
+
+##### LangChain Agent Conversation Memory Optimizer
+
+Create a Python wrapper for LangChain agents that tracks token usage across conversation turns, identifies bloated context windows, and suggests memory optimization strategies (summarization, chunking, selective history pruning). Export profiles as CSV for analysis.
+
+**Why now:** Long-running LangChain agents exhaust token budgets and inflate costs; profiling enables developers to optimize context size without manual inspection.
+
+**Stack hints:** `Python`, `LangChain`, `tiktoken`, `pandas`
+
+
+
+
+
+
+#### Rust for high-performance systems, data processing, and observability
+
+
+##### Polars Data Pipeline Profiler and Optimization Engine
+
+Build a Rust-based profiler that instruments Polars DataFrames to track column materialization, memory allocations, and operation costs. Generate optimization suggestions (column projections, partition strategies, caching hints) and visualize query plans with bottleneck highlighting.
+
+**Why now:** Polars' performance edge is lost without visibility into execution patterns; automated profiling helps developers write efficient data pipelines.
+
+**Stack hints:** `Rust`, `Polars`, `serde`, `criterion`
 
 
 
@@ -209,80 +209,80 @@ Create a TypeScript CLI that compares SBOMs generated by Syft across builds, det
 
 
 
-#### Frontend framework modernization and performance
+#### Frontend performance-first frameworks and tooling
 
 
-##### Multi-Framework Build Time Benchmarking Dashboard
+##### Multi-Framework Build Performance Comparison Toolkit
 
-Develop a full-stack tool (Node.js backend, React frontend) that runs identical projects through Vite, Webpack, and esbuild, measuring build time, bundle size, and hot reload speed. Visualize trends across framework upgrades and generate recommendations for optimization.
+Build a full-stack benchmarking tool (Node.js + React) that clones identical web projects, runs builds through Vite, Webpack, Turbopack, and esbuild, and visualizes build time, bundle size, and hot-reload latency trends over time. Include cost/benefit analysis for framework migration.
 
-**Why now:** Frontend framework modernization is trending; teams struggle to compare build performance across tools and justify framework migration costs.
+**Why now:** Frontend framework adoption decisions are expensive; teams need objective, repeatable comparisons beyond anecdotes to justify migrations.
 
-**Stack hints:** `TypeScript`, `Node.js`, `React`, `PostgreSQL`, `Vite`, `Webpack`
-
-
-
-
-
-
-#### Workflow automation and orchestration at scale
-
-
-##### Cross-Platform Workflow Migration Tool
-
-Create a TypeScript transpiler that converts n8n workflows to Windmill (and vice versa), handling differences in node compatibility and expression syntax. Include a dry-run mode and fallback handlers for unsupported patterns.
-
-**Why now:** Both n8n and Windmill are trending; teams want flexibility to switch platforms without rewriting all automation logic.
-
-**Stack hints:** `TypeScript`, `n8n SDK`, `Windmill SDK`, `AST parsing`
+**Stack hints:** `Node.js`, `React`, `PostgreSQL`, `Chart.js`, `child_process`
 
 
 
 
 
 
-#### Self-hosted remote access and infrastructure observability
+#### Workflow orchestration and low-code automation at enterprise scale
 
 
-##### Docker Container Health Dashboard for Lazydocker Integration
+##### Workflow Dependency and Impact Analyzer
 
-Build a React web UI that connects to Lazydocker's API to display real-time container health (CPU, memory, network), historical trends, and anomaly alerts. Include cross-host Docker daemon aggregation and resource usage predictions.
+Build a full-stack platform (Go backend, React frontend) that maps dependencies across n8n workflows—which workflows trigger others, share data sources, or propagate errors. Enable impact analysis: show downstream breakage if a connector is deprecated or integration fails. Include dependency graph visualization.
 
-**Why now:** Lazydocker is trending as a Docker management tool; teams need a web alternative for remote monitoring across multiple machines.
+**Why now:** Enterprise workflow ecosystems with 50+ interdependent workflows need governance tools to prevent cascading failures and understand blast radius.
 
-**Stack hints:** `React`, `TypeScript`, `Lazydocker API`, `Docker SDK`, `WebSocket`, `D3.js`
-
-
-
-
-
-
-#### AI frameworks, semantic search, and language model orchestration
-
-
-##### Semantic Search Index Health Monitor
-
-Build a full-stack system (Python backend, React frontend) that monitors vector indices (from txtai, Weaviate, etc.) for drift, stale embeddings, and retrieval quality degradation. Alert when semantic search precision falls below thresholds and suggest reindexing.
-
-**Why now:** txtai and semantic search are trending; production RAG systems suffer silent quality degradation—monitoring prevents hallucinations from outdated embeddings.
-
-**Stack hints:** `Python`, `FastAPI`, `txtai`, `React`, `PostgreSQL`
+**Stack hints:** `Go`, `React`, `PostgreSQL`, `n8n SDK`, `graphviz`
 
 
 
 
 
 
-#### Security scanning, secrets detection, and supply chain visibility
+#### Open-source parity with commercial infrastructure tools
 
 
-##### Vulnerability Remediation Recommendation Engine
+##### Self-Hosted Infrastructure Uptime and Cost Dashboard
 
-Build a Python service that ingests Grype vulnerability reports and suggests the minimum version bump for each dependency that resolves all findings. Rank suggestions by risk (breaking changes, transitive dependencies) and generate a safe upgrade plan with rollback instructions.
+Build a full-stack monitoring dashboard (Node.js + React) that aggregates uptime, response time, and resource consumption across self-hosted services (RustDesk, Paperless, Caddy). Compare actual infrastructure cost vs. equivalent commercial SaaS pricing and forecast ROI.
 
-**Why now:** Grype is trending; vulnerability reports without remediation guidance create decision paralysis—automated upgrade planning accelerates patching.
+**Why now:** Teams migrating to open-source need visibility into operational costs and reliability vs. commercial alternatives to justify self-hosting investments.
 
-**Stack hints:** `Python`, `Grype SDK`, `dependency-resolver`, `semver`, `FastAPI`
+**Stack hints:** `Node.js`, `React`, `Prometheus`, `PostgreSQL`, `Chart.js`
+
+
+
+
+
+
+#### AI infrastructure: transformers, semantic search, and agent orchestration
+
+
+##### Transformer Model Routing and Ensemble Framework
+
+Build a Python framework that enables intelligent routing of inference queries across multiple Hugging Face transformers based on input characteristics (text length, domain keywords, complexity heuristics). Include automatic model selection, A/B testing, and cost-aware routing to balance accuracy and latency.
+
+**Why now:** Teams deploying specialized transformer models need dynamic routing to optimize inference efficiency; manual selection is unscalable.
+
+**Stack hints:** `Python`, `Hugging Face Transformers`, `FastAPI`, `Pydantic`, `Ray`
+
+
+
+
+
+
+#### Rust for high-performance systems, data processing, and observability
+
+
+##### Terminal UI for Distributed Nushell Script Execution
+
+Build a full-stack tool (Nushell + egui/slint Rust GUI) that orchestrates Nushell scripts across multiple hosts with real-time output aggregation, error handling, and retry logic. Include a visual script builder and execution timeline.
+
+**Why now:** Nushell's structured data handling and type system enable complex automation; a distributed execution layer unlocks infrastructure orchestration capabilities.
+
+**Stack hints:** `Rust`, `Nushell`, `egui`, `ssh2-rs`, `tokio`
 
 
 
@@ -298,51 +298,51 @@ Build a Python service that ingests Grype vulnerability reports and suggests the
 
 
 
-#### Workflow automation and orchestration at scale
+#### Workflow orchestration and low-code automation at enterprise scale
 
 
-##### Workflow Dependency Graph and Impact Analysis Engine
+##### AI-Powered Workflow Recommendation Engine for n8n
 
-Build a full-stack platform (Go backend, React frontend) that maps dependencies across n8n/Windmill workflows (which workflows trigger others, shared data sources, error propagation). Enable impact analysis: show which workflows break if a particular connector fails or integrations are deprecated.
+Build a Python/TypeScript service that observes n8n workflow patterns (which integrations connect, common data transformations) and recommends new workflows to automate similar business processes. Include a visual suggestion UI integrated into n8n, learning from execution success rates and user feedback.
 
-**Why now:** Workflow automation platforms are maturing at scale; enterprises with 50+ workflows need governance tools to understand and manage interdependencies.
+**Why now:** n8n users often miss automation opportunities; an ML-powered suggestion engine accelerates discovery and adoption of workflow patterns.
 
-**Stack hints:** `Go`, `React`, `PostgreSQL`, `n8n SDK`, `Windmill SDK`, `D3.js`
-
-
-
+**Stack hints:** `Python`, `FastAPI`, `React`, `scikit-learn`, `n8n SDK`, `PostgreSQL`
 
 
 
 
 
 
-#### AI frameworks, semantic search, and language model orchestration
+#### Open-source parity with commercial infrastructure tools
 
 
-##### Multi-Model Transformer Ensemble and Routing Framework
+##### Zero-Trust Supply Chain Attestation Platform
 
-Develop a comprehensive Python framework that enables dynamic routing of inference queries across multiple Hugging Face transformer models based on input characteristics (length, domain, complexity). Include automatic model selection, A/B testing, and cost-aware routing to balance accuracy and latency.
+Build an end-to-end platform (Go backend, React frontend) that generates cryptographically signed attestations of build provenance, integrating system design patterns with software composition analysis (SBOM generation, vulnerability scanning). Enable downstream consumers to verify artifact integrity and security posture without trusting package registries. Support SLSA framework compliance.
 
-**Why now:** Transformers are trending as AI foundations; teams deploying multiple specialized models need intelligent routing to optimize inference efficiency and cost.
+**Why now:** Enterprises require verifiable proof of artifact provenance to meet zero-trust and compliance standards; open-source tooling (SBOM, vulnerability scanning) now enables this without proprietary solutions.
 
-**Stack hints:** `Python`, `Hugging Face Transformers`, `LangChain`, `FastAPI`, `Pydantic`, `Ray`
-
-
-
+**Stack hints:** `Go`, `React`, `COSE`, `Protocol Buffers`, `PostgreSQL`, `gRPC`
 
 
 
-#### Security scanning, secrets detection, and supply chain visibility
 
 
-##### Zero-Trust Supply Chain Attestation and Verification Platform
 
-Develop an end-to-end platform (Go backend, React frontend) that generates cryptographically signed attestations of build provenance using Syft SBOMs and Grype scans. Enable consumers to verify artifact integrity, source, and security posture without trusting package registries.
+#### AI infrastructure: transformers, semantic search, and agent orchestration
 
-**Why now:** Supply chain security (Syft, Grype) is trending; enterprises need verifiable proof of artifact provenance to meet SLSA and SSDF compliance standards.
 
-**Stack hints:** `Go`, `React`, `Syft SDK`, `Grype SDK`, `COSE signatures`, `PostgreSQL`, `gRPC`
+##### Semantic Search Index Drift and Quality Monitor
+
+Build a full-stack system (Python backend, React frontend) that monitors vector indices (Weaviate, Milvus, ChromaDB) for semantic drift—stale embeddings, relevance degradation, and retrieval quality drops. Alert when precision falls below configurable thresholds and suggest reindexing or fine-tuning strategies.
+
+**Why now:** Production RAG systems suffer silent quality degradation as embeddings age; proactive monitoring prevents hallucinations and maintains retrieval reliability.
+
+**Stack hints:** `Python`, `FastAPI`, `React`, `Weaviate SDK`, `sentence-transformers`, `PostgreSQL`, `WebSocket`
+
+
+
 
 
 
@@ -362,4 +362,4 @@ See [ABOUT.md](ABOUT.md) for full methodology details.
 
 ---
 
-*Generated 2026-11-22 19:07 UTC · commit `4d6cabd`*
+*Generated 2026-11-29 20:00 UTC · commit `2bc9bbd`*
