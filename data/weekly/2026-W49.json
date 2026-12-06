@@ -1,0 +1,413 @@
+{
+  "week_of": "2026-12-06",
+  "window_dates": [
+    "2026-11-30",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "repos": [
+    {
+      "full_name": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "url": "https://github.com/Infisical/infisical",
+      "days_trending": 6,
+      "cumulative_stars_in_window": 1397,
+      "peak_daily_stars": 702,
+      "persistence_score": 43.45678753676253
+    },
+    {
+      "full_name": "rustdesk/rustdesk",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "language": "Rust",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "days_trending": 6,
+      "cumulative_stars_in_window": 1329,
+      "peak_daily_stars": 297,
+      "persistence_score": 43.157605327294796
+    },
+    {
+      "full_name": "sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "language": "JavaScript",
+      "url": "https://github.com/sveltejs/svelte",
+      "days_trending": 6,
+      "cumulative_stars_in_window": 359,
+      "peak_daily_stars": 75,
+      "persistence_score": 35.316624188700935
+    },
+    {
+      "full_name": "helix-editor/helix",
+      "description": "A post-modern modal text editor.",
+      "language": "Rust",
+      "url": "https://github.com/helix-editor/helix",
+      "days_trending": 6,
+      "cumulative_stars_in_window": 187,
+      "peak_daily_stars": 40,
+      "persistence_score": 31.418651776979694
+    },
+    {
+      "full_name": "trpc/trpc",
+      "description": "\ud83e\uddd9\u200d\u2640\ufe0f Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
+      "language": "TypeScript",
+      "url": "https://github.com/trpc/trpc",
+      "days_trending": 6,
+      "cumulative_stars_in_window": 166,
+      "peak_daily_stars": 48,
+      "persistence_score": 30.70796287450053
+    },
+    {
+      "full_name": "pola-rs/polars",
+      "description": "Extremely fast Query Engine for DataFrames, written in Rust",
+      "language": "Rust",
+      "url": "https://github.com/pola-rs/polars",
+      "days_trending": 6,
+      "cumulative_stars_in_window": 162,
+      "peak_daily_stars": 31,
+      "persistence_score": 30.562501204840572
+    },
+    {
+      "full_name": "tokio-rs/tokio",
+      "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
+      "language": "Rust",
+      "url": "https://github.com/tokio-rs/tokio",
+      "days_trending": 6,
+      "cumulative_stars_in_window": 119,
+      "peak_daily_stars": 24,
+      "persistence_score": 28.724950456692277
+    },
+    {
+      "full_name": "caddyserver/caddy",
+      "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+      "language": "Go",
+      "url": "https://github.com/caddyserver/caddy",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 297,
+      "peak_daily_stars": 77,
+      "persistence_score": 28.485467432527024
+    },
+    {
+      "full_name": "jj-vcs/jj",
+      "description": "A Git-compatible VCS that is both simple and powerful",
+      "language": "Rust",
+      "url": "https://github.com/jj-vcs/jj",
+      "days_trending": 6,
+      "cumulative_stars_in_window": 101,
+      "peak_daily_stars": 25,
+      "persistence_score": 27.749836879705626
+    },
+    {
+      "full_name": "withastro/astro",
+      "description": "The web framework for content-driven websites.",
+      "language": "TypeScript",
+      "url": "https://github.com/withastro/astro",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 184,
+      "peak_daily_stars": 39,
+      "persistence_score": 26.101779125391623
+    },
+    {
+      "full_name": "rust-unofficial/awesome-rust",
+      "description": "A curated list of Rust code and resources.",
+      "language": "Rust",
+      "url": "https://github.com/rust-unofficial/awesome-rust",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 179,
+      "peak_daily_stars": 42,
+      "persistence_score": 25.964784254451054
+    },
+    {
+      "full_name": "axios/axios",
+      "description": "Promise based HTTP client for the browser and node.js",
+      "language": "JavaScript",
+      "url": "https://github.com/axios/axios",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 159,
+      "peak_daily_stars": 40,
+      "persistence_score": 25.37586907616913
+    },
+    {
+      "full_name": "nautechsystems/nautilus_trader",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
+      "language": "Rust",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 141,
+      "peak_daily_stars": 34,
+      "persistence_score": 24.779135288006305
+    },
+    {
+      "full_name": "directus/directus",
+      "description": "The flexible backend for all your projects \ud83d\udc30 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
+      "language": "TypeScript",
+      "url": "https://github.com/directus/directus",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 132,
+      "peak_daily_stars": 34,
+      "persistence_score": 24.45174564110877
+    },
+    {
+      "full_name": "poteto/hiring-without-whiteboards",
+      "description": "\u2b50\ufe0f Companies that don't have a broken hiring process",
+      "language": "JavaScript",
+      "url": "https://github.com/poteto/hiring-without-whiteboards",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 127,
+      "peak_daily_stars": 31,
+      "persistence_score": 24.260151319598084
+    },
+    {
+      "full_name": "PostHog/posthog",
+      "description": "\ud83e\udd94 PostHog is the leading platform for building self-driving products. Our developer tools \u2013 AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more \u2013 capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
+      "language": "Python",
+      "url": "https://github.com/PostHog/posthog",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 125,
+      "peak_daily_stars": 33,
+      "persistence_score": 24.18140953475739
+    },
+    {
+      "full_name": "perspective-dev/perspective",
+      "description": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
+      "language": "Rust",
+      "url": "https://github.com/perspective-dev/perspective",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 125,
+      "peak_daily_stars": 33,
+      "persistence_score": 24.18140953475739
+    },
+    {
+      "full_name": "immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "url": "https://github.com/immich-app/immich",
+      "days_trending": 4,
+      "cumulative_stars_in_window": 364,
+      "peak_daily_stars": 108,
+      "persistence_score": 23.599589414329966
+    },
+    {
+      "full_name": "makeplane/plane",
+      "description": "\ud83d\udd25\ud83d\udd25\ud83d\udd25 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
+      "language": "TypeScript",
+      "url": "https://github.com/makeplane/plane",
+      "days_trending": 4,
+      "cumulative_stars_in_window": 348,
+      "peak_daily_stars": 132,
+      "persistence_score": 23.420287688809708
+    },
+    {
+      "full_name": "nlohmann/json",
+      "description": "JSON for Modern C++",
+      "language": "C++",
+      "url": "https://github.com/nlohmann/json",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 84,
+      "peak_daily_stars": 23,
+      "persistence_score": 22.21325628245158
+    },
+    {
+      "full_name": "huggingface/transformers",
+      "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+      "language": "Python",
+      "url": "https://github.com/huggingface/transformers",
+      "days_trending": 4,
+      "cumulative_stars_in_window": 257,
+      "peak_daily_stars": 74,
+      "persistence_score": 22.21183833968647
+    },
+    {
+      "full_name": "jgraph/drawio-desktop",
+      "description": "Official electron build of draw.io",
+      "language": "JavaScript",
+      "url": "https://github.com/jgraph/drawio-desktop",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 80,
+      "peak_daily_stars": 20,
+      "persistence_score": 21.972245773362197
+    },
+    {
+      "full_name": "saadeghi/daisyui",
+      "description": "\ud83c\udf3c \ud83c\udf3c \ud83c\udf3c \ud83c\udf3c \ud83c\udf3c \u2003The most popular, free and open-source Tailwind CSS component library",
+      "language": "JavaScript",
+      "url": "https://github.com/saadeghi/daisyui",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 80,
+      "peak_daily_stars": 22,
+      "persistence_score": 21.972245773362197
+    },
+    {
+      "full_name": "freeCodeCamp/freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "language": "TypeScript",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "days_trending": 4,
+      "cumulative_stars_in_window": 239,
+      "peak_daily_stars": 74,
+      "persistence_score": 21.922555693367965
+    },
+    {
+      "full_name": "jesseduffield/lazydocker",
+      "description": "The lazier way to manage everything docker",
+      "language": "Go",
+      "url": "https://github.com/jesseduffield/lazydocker",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 79,
+      "peak_daily_stars": 24,
+      "persistence_score": 21.910133173369406
+    },
+    {
+      "full_name": "safetensors/safetensors",
+      "description": "Simple, safe way to store and distribute tensors",
+      "language": "Rust",
+      "url": "https://github.com/safetensors/safetensors",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 73,
+      "peak_daily_stars": 22,
+      "persistence_score": 21.52032546602085
+    },
+    {
+      "full_name": "frappe/hrms",
+      "description": "Open Source HR and Payroll Software",
+      "language": "Python",
+      "url": "https://github.com/frappe/hrms",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 70,
+      "peak_daily_stars": 28,
+      "persistence_score": 21.313399385206576
+    },
+    {
+      "full_name": "mui/material-ui",
+      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+      "language": "JavaScript",
+      "url": "https://github.com/mui/material-ui",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 65,
+      "peak_daily_stars": 21,
+      "persistence_score": 20.948273710132128
+    },
+    {
+      "full_name": "coder/coder",
+      "description": "Secure environments for developers and their agents",
+      "language": "Go",
+      "url": "https://github.com/coder/coder",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 62,
+      "peak_daily_stars": 22,
+      "persistence_score": 20.715673631957664
+    },
+    {
+      "full_name": "n0-computer/iroh",
+      "description": "IP addresses break, dial keys instead. A library that adds QUIC + NAT Traversal to your apps.",
+      "language": "Rust",
+      "url": "https://github.com/n0-computer/iroh",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 55,
+      "peak_daily_stars": 15,
+      "persistence_score": 20.12675845367575
+    },
+    {
+      "full_name": "yt-dlp/yt-dlp",
+      "description": "A feature-rich command-line audio/video downloader",
+      "language": "Python",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "days_trending": 3,
+      "cumulative_stars_in_window": 793,
+      "peak_daily_stars": 273,
+      "persistence_score": 20.03125038374141
+    },
+    {
+      "full_name": "gfx-rs/wgpu",
+      "description": "A cross-platform, safe, pure-Rust graphics API.",
+      "language": "Rust",
+      "url": "https://github.com/gfx-rs/wgpu",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 50,
+      "peak_daily_stars": 14,
+      "persistence_score": 19.659128163621627
+    },
+    {
+      "full_name": "calcom/cal.diy",
+      "description": "Scheduling infrastructure for absolutely everyone.",
+      "language": "TypeScript",
+      "url": "https://github.com/calcom/cal.diy",
+      "days_trending": 4,
+      "cumulative_stars_in_window": 112,
+      "peak_daily_stars": 33,
+      "persistence_score": 18.909551274849363
+    },
+    {
+      "full_name": "huggingface/diffusers",
+      "description": "\ud83e\udd17 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
+      "language": "Python",
+      "url": "https://github.com/huggingface/diffusers",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 42,
+      "peak_daily_stars": 13,
+      "persistence_score": 18.806000578467813
+    },
+    {
+      "full_name": "projectdiscovery/nuclei-templates",
+      "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
+      "language": "JavaScript",
+      "url": "https://github.com/projectdiscovery/nuclei-templates",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 41,
+      "peak_daily_stars": 11,
+      "persistence_score": 18.68834809141684
+    },
+    {
+      "full_name": "baserow/baserow",
+      "description": "Build databases, automations, apps & agents with AI \u2014 no code. Open source platform available on cloud and self-hosted. GDPR, HIPAA, SOC 2 compliant. Best Airtable alternative.",
+      "language": "Python",
+      "url": "https://github.com/baserow/baserow",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 41,
+      "peak_daily_stars": 14,
+      "persistence_score": 18.68834809141684
+    },
+    {
+      "full_name": "nushell/nushell",
+      "description": "A new type of shell",
+      "language": "Rust",
+      "url": "https://github.com/nushell/nushell",
+      "days_trending": 4,
+      "cumulative_stars_in_window": 105,
+      "peak_daily_stars": 42,
+      "persistence_score": 18.653756376448268
+    },
+    {
+      "full_name": "n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "url": "https://github.com/n8n-io/n8n",
+      "days_trending": 3,
+      "cumulative_stars_in_window": 455,
+      "peak_daily_stars": 160,
+      "persistence_score": 18.36747842854316
+    },
+    {
+      "full_name": "bluenviron/mediamtx",
+      "description": "Ready-to-use Media-over-QUIC / SRT / WebRTC / RTSP / RTMP / LL-HLS / MPEG-TS / RTP live media server and media proxy that allows to read, publish, proxy, record and playback real-time video and audio streams.",
+      "language": "Go",
+      "url": "https://github.com/bluenviron/mediamtx",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 38,
+      "peak_daily_stars": 10,
+      "persistence_score": 18.317808230648232
+    },
+    {
+      "full_name": "donnemartin/system-design-primer",
+      "description": "Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.",
+      "language": "Python",
+      "url": "https://github.com/donnemartin/system-design-primer",
+      "days_trending": 3,
+      "cumulative_stars_in_window": 434,
+      "peak_daily_stars": 171,
+      "persistence_score": 18.22603809326605
+    }
+  ]
+}

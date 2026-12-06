@@ -1,0 +1,257 @@
+{
+  "week_of": "2026-12-06",
+  "topics": [
+    {
+      "slug": "secrets-and-access-infrastructure",
+      "title": "Secrets, certificates, and access control infrastructure",
+      "summary": "Platforms like Infisical are consolidating secrets management, certificate lifecycle, and AI agent credential isolation into unified infrastructure. Teams need centralized, auditable control over sensitive credentials across diverse deployment contexts.",
+      "supporting_repos": [
+        "Infisical/infisical",
+        "coder/coder",
+        "rustdesk/rustdesk"
+      ]
+    },
+    {
+      "slug": "rust-system-tools",
+      "title": "Rust for system tools, editors, and data processing",
+      "summary": "Rust continues expanding into terminal UIs, version control, and data processing (Helix, jj, Polars, Nushell). The ecosystem now spans interactive editors and shell environments alongside high-performance analytics, displacing incumbents in usability and safety.",
+      "supporting_repos": [
+        "helix-editor/helix",
+        "jj-vcs/jj",
+        "pola-rs/polars",
+        "nushell/nushell",
+        "tokio-rs/tokio"
+      ]
+    },
+    {
+      "slug": "type-safe-full-stack",
+      "title": "End-to-end type safety and API contracts",
+      "summary": "Tools like tRPC, Directus, and Astro reflect growing demand for frameworks that enforce type safety from database schema to frontend, eliminating runtime contract mismatches and enabling fearless refactoring.",
+      "supporting_repos": [
+        "trpc/trpc",
+        "directus/directus",
+        "withastro/astro",
+        "sveltejs/svelte"
+      ]
+    },
+    {
+      "slug": "open-source-infrastructure",
+      "title": "Open-source parity for proprietary infrastructure",
+      "summary": "Mature self-hosted alternatives (RustDesk, Caddy, Immich, Plane, Cal.com) now offer production-grade reliability with compliance certifications, enabling enterprises to migrate from lock-in without sacrificing features or security.",
+      "supporting_repos": [
+        "rustdesk/rustdesk",
+        "caddyserver/caddy",
+        "immich-app/immich",
+        "makeplane/plane",
+        "calcom/cal.diy"
+      ]
+    },
+    {
+      "slug": "ai-inference-and-ml-ops",
+      "title": "AI inference, model serving, and ML observability",
+      "summary": "Hugging Face Transformers, Diffusers, and SafeTensors dominate, with emerging focus on safe tensor serialization and reproducible model distribution. Teams are building inference stacks that prioritize model provenance, determinism, and efficient serving.",
+      "supporting_repos": [
+        "huggingface/transformers",
+        "huggingface/diffusers",
+        "safetensors/safetensors",
+        "perspective-dev/perspective"
+      ]
+    }
+  ],
+  "whats_new": "Secrets and credential infrastructure has emerged as a critical theme (Infisical) alongside persistent open-source alternatives (RustDesk, Caddy, Immich, Plane). Rust's ecosystem continues consolidating with modal editors (Helix), version control (jj), and shell environments (Nushell) now competing with incumbents on UX and type safety. Type-safe full-stack development (tRPC, Directus, Astro) has crystallized as a distinct pattern separate from framework choice. AI infrastructure themes have shifted from language models to model serving and tensor safety (SafeTensors), indicating production maturity and supply-chain concerns.",
+  "projects": [
+    {
+      "title": "Infisical Rotation Policy Simulator",
+      "topic_slug": "secrets-and-access-infrastructure",
+      "scope": "short",
+      "pitch": "Build a CLI that simulates secret rotation policies without executing them live. Users can test cascading updates across dependent applications, preview rollout schedules, and detect conflicts before applying. Export simulation results as a dependency graph showing which services would be affected at each rotation stage.",
+      "why_now": "Teams managing secrets at scale need dry-run capability to prevent cascading failures during rotation; simulation accelerates confidence in complex rotation policies.",
+      "stack_hints": [
+        "TypeScript",
+        "Infisical API",
+        "yargs",
+        "node-graph"
+      ]
+    },
+    {
+      "title": "Rust Editor Plugin Benchmarker",
+      "topic_slug": "rust-system-tools",
+      "scope": "short",
+      "pitch": "Build a Rust binary that instruments Helix (and other modal editors) to profile plugin initialization time, memory overhead, and keystroke latency impact. Generate a report identifying performance regressions and comparing plugin overhead across editor versions.",
+      "why_now": "Modal editor ecosystems lack standardized performance profiling; developers need data-driven guidance to build efficient plugins that don't degrade core UX.",
+      "stack_hints": [
+        "Rust",
+        "Helix API",
+        "criterion",
+        "serde"
+      ]
+    },
+    {
+      "title": "tRPC Schema Drift Detector",
+      "topic_slug": "type-safe-full-stack",
+      "scope": "short",
+      "pitch": "Build a TypeScript CLI that compares tRPC router schemas across git commits and surfaces breaking changes in procedure signatures, input types, or output shapes. Flag deprecated procedures and suggest migration paths for downstream consumers.",
+      "why_now": "Type-safe APIs still suffer from silent contract breakage during refactoring; automated schema diffing prevents runtime errors in full-stack systems.",
+      "stack_hints": [
+        "TypeScript",
+        "tRPC",
+        "ast-grep",
+        "git"
+      ]
+    },
+    {
+      "title": "Caddy Reverse Proxy Config Auditor",
+      "topic_slug": "open-source-infrastructure",
+      "scope": "short",
+      "pitch": "Build a Rust CLI that parses Caddy configuration files and audits for security misconfigurations: weak TLS versions, missing HSTS headers, overly permissive CORS policies, and unencrypted upstream connections. Suggest hardening rules and generate compliance reports.",
+      "why_now": "Self-hosted infrastructure operators lack automated security validation; Caddy config auditing prevents common deployment vulnerabilities before production.",
+      "stack_hints": [
+        "Rust",
+        "Caddy config parser",
+        "serde_json"
+      ]
+    },
+    {
+      "title": "SafeTensors Model Fingerprint Verifier",
+      "topic_slug": "ai-inference-and-ml-ops",
+      "scope": "short",
+      "pitch": "Build a Python CLI that generates cryptographic fingerprints of SafeTensors model files, tracks provenance metadata (source repo, commit, training date), and verifies integrity before loading. Alert on suspicious model modifications and log fingerprints for audit trails.",
+      "why_now": "Teams downloading models from multiple sources need verifiable proof of model authenticity and immutability; fingerprinting prevents model poisoning attacks.",
+      "stack_hints": [
+        "Python",
+        "safetensors",
+        "hashlib",
+        "pydantic"
+      ]
+    },
+    {
+      "title": "Secret Rotation Dependency Orchestrator",
+      "topic_slug": "secrets-and-access-infrastructure",
+      "scope": "medium",
+      "pitch": "Build a full-stack service (Go backend, React frontend) that maps dependencies between secrets managed in Infisical, tracks which applications consume each secret, and automates coordinated rotation schedules. Include canary deployment of rotated secrets to test environments before full rollout, with rollback capability and audit logging.",
+      "why_now": "Enterprise teams with 50+ dependent services need orchestrated secret rotation to prevent cascading outages; a dependency-aware system makes rotation safe and predictable.",
+      "stack_hints": [
+        "Go",
+        "React",
+        "PostgreSQL",
+        "Infisical SDK",
+        "graphviz"
+      ]
+    },
+    {
+      "title": "Helix Modular Plugin Architecture Testbed",
+      "topic_slug": "rust-system-tools",
+      "scope": "medium",
+      "pitch": "Build a full-stack plugin development framework (Rust + React) that enables developers to write Helix plugins in WebAssembly alongside native Rust modules. Include a visual debugger, hot-reload sandbox, and performance profiler. Enable plugin composition (chaining multiple plugins with data flow) and dependency management.",
+      "why_now": "Helix lacks a mature plugin ecosystem compared to Vim/Neovim; a unified framework with WebAssembly support and modular composition accelerates third-party development.",
+      "stack_hints": [
+        "Rust",
+        "WebAssembly",
+        "React",
+        "Wasmtime",
+        "Helix API"
+      ]
+    },
+    {
+      "title": "Full-Stack Type Safety Violation Detector",
+      "topic_slug": "type-safe-full-stack",
+      "scope": "medium",
+      "pitch": "Build a full-stack linter (Node.js + TypeScript) that tracks type definitions across tRPC routers, database schemas (Prisma/Drizzle), and frontend components. Flag type mismatches, missing serialization handlers, and unsafe JSON coercions. Suggest fixes and provide a visual dependency graph showing which types flow through the system.",
+      "why_now": "Even type-safe stacks suffer from edge-case type violations at integration boundaries; proactive detection prevents runtime surprises in production.",
+      "stack_hints": [
+        "TypeScript",
+        "tRPC",
+        "Prisma",
+        "ESLint",
+        "ast-grep"
+      ]
+    },
+    {
+      "title": "Open-Source Infrastructure Cost vs. SaaS ROI Calculator",
+      "topic_slug": "open-source-infrastructure",
+      "scope": "medium",
+      "pitch": "Build a full-stack dashboard (Node.js + React) that lets users input their infrastructure topology (self-hosted services like Caddy, RustDesk, Immich, Plane), monitor actual operational costs (compute, storage, bandwidth), and compare against equivalent commercial SaaS pricing. Generate ROI projections over time and identify cost optimization opportunities.",
+      "why_now": "Teams migrating to open-source need transparent ROI justification; a cost tracking tool enables data-driven decisions on self-hosting vs. SaaS trade-offs.",
+      "stack_hints": [
+        "Node.js",
+        "React",
+        "PostgreSQL",
+        "Prometheus",
+        "Chart.js"
+      ]
+    },
+    {
+      "title": "Model Inference Route Optimizer with Telemetry",
+      "topic_slug": "ai-inference-and-ml-ops",
+      "scope": "medium",
+      "pitch": "Build a Python framework that routes inference requests across multiple Hugging Face models based on query characteristics (text length, domain keywords, task type), collects telemetry on latency and accuracy, and uses bandits algorithms to optimize routing dynamically. Include A/B testing and cost-aware routing to balance accuracy and inference expense.",
+      "why_now": "Teams deploying specialized transformer models need intelligent routing to maximize throughput and minimize cost; adaptive routing learns from live inference patterns.",
+      "stack_hints": [
+        "Python",
+        "FastAPI",
+        "Hugging Face Transformers",
+        "Ray",
+        "Pydantic"
+      ]
+    },
+    {
+      "title": "Distributed Nushell Orchestration Framework",
+      "topic_slug": "rust-system-tools",
+      "scope": "long",
+      "pitch": "Build a full-stack system (Rust backend with egui/slint frontend) that enables orchestration of Nushell scripts across SSH-accessible hosts with real-time output aggregation, structured error handling, and dependency management. Support script composition, parameterized execution, and execution history replay. Include a visual DAG builder for complex multi-host workflows and automatic parallelization.",
+      "why_now": "Nushell's structured data model enables sophisticated automation; a distributed orchestration layer unlocks infrastructure-as-code scenarios without deploying separate agents.",
+      "stack_hints": [
+        "Rust",
+        "Nushell",
+        "egui",
+        "ssh2-rs",
+        "tokio"
+      ]
+    },
+    {
+      "title": "Zero-Trust Supply Chain Attestation and Verification Platform",
+      "topic_slug": "open-source-infrastructure",
+      "scope": "long",
+      "pitch": "Build an end-to-end platform (Go backend, React frontend) that generates cryptographically signed attestations for build artifacts, integrating SLSA framework compliance, SBOM generation, and vulnerability scanning. Enable downstream consumers (developers, CI/CD systems) to verify artifact provenance without trusting package registries. Support COSE signing, in-toto, and reproducible build verification.",
+      "why_now": "Enterprises require verifiable proof of artifact origin and security posture to meet zero-trust standards; open-source tooling (SBOM, signing, scanning) now enables this without proprietary solutions.",
+      "stack_hints": [
+        "Go",
+        "React",
+        "COSE",
+        "Protocol Buffers",
+        "PostgreSQL",
+        "gRPC"
+      ]
+    },
+    {
+      "title": "Semantic Search Quality Monitoring and Drift Detection System",
+      "topic_slug": "ai-inference-and-ml-ops",
+      "scope": "long",
+      "pitch": "Build a full-stack system (Python backend, React frontend) that monitors vector indices (Weaviate, Milvus, ChromaDB) for semantic drift, stale embeddings, and retrieval quality degradation. Trigger alerts when precision/recall fall below thresholds and suggest reindexing or fine-tuning strategies. Track embedding staleness and provide visualizations of semantic similarity distributions over time.",
+      "why_now": "Production RAG systems suffer silent quality degradation as embeddings age; proactive monitoring prevents hallucinations and maintains retrieval reliability without manual inspection.",
+      "stack_hints": [
+        "Python",
+        "FastAPI",
+        "React",
+        "Weaviate SDK",
+        "sentence-transformers",
+        "PostgreSQL",
+        "WebSocket"
+      ]
+    },
+    {
+      "title": "Enterprise Secret Compliance and Audit Framework",
+      "topic_slug": "secrets-and-access-infrastructure",
+      "scope": "long",
+      "pitch": "Build a comprehensive compliance platform (TypeScript/Go, React frontend) layered on Infisical that tracks secret access patterns, enforces rotation compliance (SOC 2, FedRAMP, HIPAA standards), and generates audit reports. Integrate with identity providers for RBAC, detect suspicious access patterns using anomaly detection, and support policy-as-code for secret lifecycle governance.",
+      "why_now": "Self-hosted secret management requires compliance visibility; a unified audit and policy framework enables enterprises to adopt Infisical without vendor compliance verification.",
+      "stack_hints": [
+        "TypeScript",
+        "React",
+        "PostgreSQL",
+        "Infisical SDK",
+        "scikit-learn"
+      ]
+    }
+  ]
+}
