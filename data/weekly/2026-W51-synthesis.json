@@ -1,0 +1,266 @@
+{
+  "week_of": "2026-12-20",
+  "topics": [
+    {
+      "slug": "workflow-automation-and-integration",
+      "title": "Workflow automation and integration platforms",
+      "summary": "Fair-code and open-source automation platforms (n8n, Plane, Cal) are consolidating no-code/low-code integration with native AI capabilities, enabling teams to orchestrate complex multi-service workflows without vendor lock-in.",
+      "supporting_repos": [
+        "n8n-io/n8n",
+        "makeplane/plane",
+        "calcom/cal.diy"
+      ]
+    },
+    {
+      "slug": "credential-and-secret-infrastructure",
+      "title": "Credential verification and secret scanning infrastructure",
+      "summary": "Tools like TruffleHog and Nuclei are maturing secret detection, vulnerability scanning, and credential verification into production-grade infrastructure for DevSecOps pipelines and compliance automation.",
+      "supporting_repos": [
+        "trufflesecurity/trufflehog",
+        "projectdiscovery/nuclei",
+        "projectdiscovery/nuclei-templates"
+      ]
+    },
+    {
+      "slug": "rust-performance-ecosystems",
+      "title": "Rust performance ecosystems and system tooling",
+      "summary": "Rust continues displacing incumbents in data processing (Polars), linting (Ruff), vector databases (Qdrant), and runtime optimization, driven by safety and performance requirements in AI/ML and infrastructure stacks.",
+      "supporting_repos": [
+        "pola-rs/polars",
+        "astral-sh/ruff",
+        "qdrant/qdrant",
+        "slint-ui/slint"
+      ]
+    },
+    {
+      "slug": "headless-cms-and-backend-abstraction",
+      "title": "Headless CMS and backend abstraction layers",
+      "summary": "Platforms like Directus and projects emphasizing database-first backend design enable developers to generate APIs, admin panels, and content management from schema without custom backend code.",
+      "supporting_repos": [
+        "directus/directus",
+        "DioxusLabs/dioxus",
+        "oven-sh/bun"
+      ]
+    },
+    {
+      "slug": "identity-and-access-infrastructure",
+      "title": "Identity and access control infrastructure",
+      "summary": "Open-source identity platforms (Zitadel, Headscale) and self-hosted networking primitives are enabling enterprises to build zero-trust architecture and federated identity systems without proprietary SaaS dependencies.",
+      "supporting_repos": [
+        "zitadel/zitadel",
+        "juanfont/headscale",
+        "rustdesk/rustdesk"
+      ]
+    }
+  ],
+  "whats_new": "Workflow automation has emerged as a distinct theme beyond last week's AI infrastructure focus, with n8n, Plane, and Cal consolidating orchestration capabilities. Secret scanning and credential verification have crystallized into a dedicated infrastructure category (TruffleHog, Nuclei) separate from general DevSecOps. Rust's reach has expanded from editors/VCS into data processing and vector databases, displacing Python-centric tooling in performance-critical domains. Identity and access control infrastructure now represents a parallel pillar to secrets management, reflecting zero-trust architecture adoption.",
+  "projects": [
+    {
+      "title": "Workflow Execution Replay and Audit Dashboard",
+      "topic_slug": "workflow-automation-and-integration",
+      "scope": "short",
+      "pitch": "Build a lightweight dashboard that captures execution traces from n8n workflow runs, records variable state at each step, and enables reverse playback to inspect intermediate outputs and identify failure points. Export execution snapshots for compliance and debugging.",
+      "why_now": "Teams automating critical workflows need post-mortem visibility when integrations fail silently; replay capability accelerates root cause analysis without re-triggering external services.",
+      "stack_hints": [
+        "TypeScript",
+        "n8n API",
+        "SQLite",
+        "React"
+      ]
+    },
+    {
+      "title": "Secret Rotation Dryrun Simulator for DevOps Pipelines",
+      "topic_slug": "credential-and-secret-infrastructure",
+      "scope": "short",
+      "pitch": "Build a CLI tool that simulates credential rotation across a fleet of services by parsing TruffleHog scan results and mapping credential dependencies. Generate a visual dependency graph showing which services would need updates, detect circular dependencies, and test rotation sequences in isolation.",
+      "why_now": "Teams rotating secrets at scale risk cascading failures; a dry-run simulator identifies conflicts before applying rotations to production infrastructure.",
+      "stack_hints": [
+        "Go",
+        "TruffleHog API",
+        "Graphviz",
+        "Cobra"
+      ]
+    },
+    {
+      "title": "Polars DataFrame Schema Versioning and Migration CLI",
+      "topic_slug": "rust-performance-ecosystems",
+      "scope": "short",
+      "pitch": "Build a Rust CLI that tracks schema changes in Polars dataframes over time, detects breaking changes (column removals, type mismatches), and auto-generates migration scripts. Flag non-backward-compatible transformations and suggest migration strategies.",
+      "why_now": "Data pipelines using Polars suffer from schema drift; a versioning tool prevents silent data loss and downstream processing errors when schemas evolve.",
+      "stack_hints": [
+        "Rust",
+        "Polars",
+        "Serde",
+        "Clap"
+      ]
+    },
+    {
+      "title": "Directus Content Approval Workflow Engine",
+      "topic_slug": "headless-cms-and-backend-abstraction",
+      "scope": "short",
+      "pitch": "Build a plugin for Directus that layers multi-stage approval workflows on top of content collections. Define who can edit, review, and publish at each stage, with notifications and rollback capability for rejected changes.",
+      "why_now": "Headless CMS adoption by teams requires governance; a workflow layer enables editorial control without custom backend logic.",
+      "stack_hints": [
+        "TypeScript",
+        "Directus SDK",
+        "Vue.js"
+      ]
+    },
+    {
+      "title": "Zitadel Federation Attribute Mapper and Sync",
+      "topic_slug": "identity-and-access-infrastructure",
+      "scope": "short",
+      "pitch": "Build a TypeScript utility that maps and syncs user attributes between multiple Zitadel organizations and external identity providers. Handle attribute transformations, conflict resolution, and audit logging for federated identity scenarios.",
+      "why_now": "Enterprises building zero-trust systems need to synchronize identities across federated Zitadel instances; attribute mapping reduces manual provisioning overhead.",
+      "stack_hints": [
+        "TypeScript",
+        "Zitadel API",
+        "node-fetch"
+      ]
+    },
+    {
+      "title": "n8n Workflow Cost Attribution and Optimization Analyzer",
+      "topic_slug": "workflow-automation-and-integration",
+      "scope": "medium",
+      "pitch": "Build a full-stack system (Node.js + React) that instruments n8n workflows, tracks API call costs to third-party integrations (by step and service), and correlates execution time with cost. Recommend optimizations (batching, caching, rate-limit tuning) and provide cost forecasting.",
+      "why_now": "Organizations scaling automation workflows need visibility into integration costs; cost attribution by workflow step enables data-driven optimization decisions.",
+      "stack_hints": [
+        "Node.js",
+        "React",
+        "PostgreSQL",
+        "n8n API",
+        "Chart.js"
+      ]
+    },
+    {
+      "title": "TruffleHog Finding Remediation Workflow Orchestrator",
+      "topic_slug": "credential-and-secret-infrastructure",
+      "scope": "medium",
+      "pitch": "Build a full-stack platform (Go + React) that integrates TruffleHog scan results with incident response workflows. Auto-detect credential type, suggest remediation actions (rotation, revocation, invalidation), trigger n8n workflows for multi-service credential rotation, and track remediation status with audit trails.",
+      "why_now": "Teams detecting leaked credentials need coordinated remediation across dependent services; orchestration reduces mean-time-to-remediate and prevents manual coordination errors.",
+      "stack_hints": [
+        "Go",
+        "React",
+        "PostgreSQL",
+        "TruffleHog API",
+        "n8n SDK"
+      ]
+    },
+    {
+      "title": "Polars Data Quality Monitoring and Drift Detection",
+      "topic_slug": "rust-performance-ecosystems",
+      "scope": "medium",
+      "pitch": "Build a Rust-based data profiler that monitors Polars dataframe statistics over time (distributions, cardinality, null rates, outlier counts), detects anomalous deviations, and surfaces data quality issues before they propagate. Include alerting and historical trend visualization.",
+      "why_now": "High-performance data pipelines using Polars lack built-in quality monitoring; detecting drift early prevents cascading errors in downstream ML systems.",
+      "stack_hints": [
+        "Rust",
+        "Polars",
+        "Arrow",
+        "Statrs",
+        "WebAssembly"
+      ]
+    },
+    {
+      "title": "Directus Multi-Tenant Isolation and Schema Templating",
+      "topic_slug": "headless-cms-and-backend-abstraction",
+      "scope": "medium",
+      "pitch": "Build a TypeScript extension for Directus that enables schema templating and multi-tenant isolation, allowing SaaS applications to provision isolated content backends for each customer. Include tenant-scoped permission models, usage quotas, and automated schema versioning.",
+      "why_now": "SaaS platforms adopting Directus need multi-tenant safety; a templating system eliminates manual schema provisioning and enforces isolation boundaries.",
+      "stack_hints": [
+        "TypeScript",
+        "Directus SDK",
+        "PostgreSQL",
+        "Prisma"
+      ]
+    },
+    {
+      "title": "Zero-Trust Access Token Lifecycle Manager",
+      "topic_slug": "identity-and-access-infrastructure",
+      "scope": "medium",
+      "pitch": "Build a full-stack system (Go + React) layered on Zitadel that manages short-lived access tokens across distributed services, enforces token rotation policies, and tracks token lineage (which principals issued tokens to which services). Include anomaly detection for suspicious token usage patterns.",
+      "why_now": "Zero-trust architecture requires granular token lifecycle control; centralized management prevents token compromise and enables real-time revocation.",
+      "stack_hints": [
+        "Go",
+        "React",
+        "PostgreSQL",
+        "Zitadel API",
+        "gRPC"
+      ]
+    },
+    {
+      "title": "Enterprise Workflow Governance and Compliance Framework",
+      "topic_slug": "workflow-automation-and-integration",
+      "scope": "long",
+      "pitch": "Build a comprehensive compliance layer (TypeScript/Go backend, React frontend) for n8n that enforces workflow approval gates, audit logging, and regulatory compliance (SOC 2, HIPAA, FedRAMP). Include policy-as-code for workflow constraints, automatic compliance scoring, and drift detection for unapproved workflow modifications.",
+      "why_now": "Enterprises automating sensitive workflows require compliance verification without manually auditing; a governance framework enables regulatory adoption at scale.",
+      "stack_hints": [
+        "TypeScript",
+        "Go",
+        "React",
+        "PostgreSQL",
+        "n8n API",
+        "CEL"
+      ]
+    },
+    {
+      "title": "Distributed Credential Supply Chain Attestation Platform",
+      "topic_slug": "credential-and-secret-infrastructure",
+      "scope": "long",
+      "pitch": "Build an end-to-end platform (Go backend, React frontend) that generates cryptographically signed attestations for credential rotation events, integrates TruffleHog leak detection with COSE signing, and enables downstream services to verify credential provenance without trusting intermediaries. Support SLSA compliance and reproducible rotation verification.",
+      "why_now": "Zero-trust systems require proof of credential rotation completeness; attestation enables services to verify that secrets were rotated by authorized actors without trusting a central log.",
+      "stack_hints": [
+        "Go",
+        "React",
+        "COSE",
+        "Protocol Buffers",
+        "TruffleHog API",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "title": "Rust-Native OLAP Analytics Platform with Polars",
+      "topic_slug": "rust-performance-ecosystems",
+      "scope": "long",
+      "pitch": "Build a full-stack OLAP analytics engine (Rust backend with Arrow/Polars, React frontend) that ingests structured data, enables SQL queries compiled to Polars dataframe operations, and provides interactive visualizations. Optimize for sub-second queries on gigabyte-scale datasets and support incremental updates without full recomputation.",
+      "why_now": "Rust's performance advantages in data processing enable analytics platforms that compete with commercial OLAP databases; building a full stack demonstrates why performance-critical tooling is shifting to Rust.",
+      "stack_hints": [
+        "Rust",
+        "Polars",
+        "Arrow",
+        "DataFusion",
+        "React",
+        "WebAssembly"
+      ]
+    },
+    {
+      "title": "Headless CMS Multi-Version Content Management with Directus",
+      "topic_slug": "headless-cms-and-backend-abstraction",
+      "scope": "long",
+      "pitch": "Build a full-stack extension platform (TypeScript + React) for Directus that enables versioning, branching, and merging of content collections (similar to Git workflows). Support preview environments, scheduled publications, rollback to previous versions, and collaborative editing with conflict resolution.",
+      "why_now": "Content teams adopting headless CMS need familiar Git-like workflows; a versioning system enables safe experimentation and audit trails without forking databases.",
+      "stack_hints": [
+        "TypeScript",
+        "React",
+        "Directus SDK",
+        "PostgreSQL",
+        "simple-git"
+      ]
+    },
+    {
+      "title": "Federated Identity and Access Mesh for Microservices",
+      "topic_slug": "identity-and-access-infrastructure",
+      "scope": "long",
+      "pitch": "Build a full-stack service mesh authentication layer (Rust daemon + Go control plane + React dashboard) that uses Zitadel for identity, enforces fine-grained access policies between microservices, and provides real-time audit logs of all service-to-service interactions. Enable automatic certificate rotation and anomaly detection for suspicious access patterns.",
+      "why_now": "Zero-trust architecture at scale requires coordination across hundreds of service-to-service connections; a unified mesh prevents lateral movement and enables compliance visibility.",
+      "stack_hints": [
+        "Rust",
+        "Go",
+        "React",
+        "Zitadel API",
+        "mTLS",
+        "Protocol Buffers",
+        "PostgreSQL"
+      ]
+    }
+  ]
+}
