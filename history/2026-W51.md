@@ -1,91 +1,27 @@
 # Trending Project Ideas
 
-**Week of 2026-12-06** | [About this project](ABOUT.md)
+**Week of 2026-12-20** | [About this project](ABOUT.md)
 
 ---
 
 > **What's new this week**
 >
-> Secrets and credential infrastructure has emerged as a critical theme (Infisical) alongside persistent open-source alternatives (RustDesk, Caddy, Immich, Plane). Rust's ecosystem continues consolidating with modal editors (Helix), version control (jj), and shell environments (Nushell) now competing with incumbents on UX and type safety. Type-safe full-stack development (tRPC, Directus, Astro) has crystallized as a distinct pattern separate from framework choice. AI infrastructure themes have shifted from language models to model serving and tensor safety (SafeTensors), indicating production maturity and supply-chain concerns.
+> Workflow automation has emerged as a distinct theme beyond last week's AI infrastructure focus, with n8n, Plane, and Cal consolidating orchestration capabilities. Secret scanning and credential verification have crystallized into a dedicated infrastructure category (TruffleHog, Nuclei) separate from general DevSecOps. Rust's reach has expanded from editors/VCS into data processing and vector databases, displacing Python-centric tooling in performance-critical domains. Identity and access control infrastructure now represents a parallel pillar to secrets management, reflecting zero-trust architecture adoption.
 
 ---
 
 ## Trending Topics
 
 
-### Secrets, certificates, and access control infrastructure
+### Workflow automation and integration platforms
 
-Platforms like Infisical are consolidating secrets management, certificate lifecycle, and AI agent credential isolation into unified infrastructure. Teams need centralized, auditable control over sensitive credentials across diverse deployment contexts.
+Fair-code and open-source automation platforms (n8n, Plane, Cal) are consolidating no-code/low-code integration with native AI capabilities, enabling teams to orchestrate complex multi-service workflows without vendor lock-in.
 
 <details>
 <summary>Supporting repos (3)</summary>
 
 
-- [Infisical/infisical](https://github.com/Infisical/infisical)
-
-- [coder/coder](https://github.com/coder/coder)
-
-- [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
-
-
-</details>
-
-
-### Rust for system tools, editors, and data processing
-
-Rust continues expanding into terminal UIs, version control, and data processing (Helix, jj, Polars, Nushell). The ecosystem now spans interactive editors and shell environments alongside high-performance analytics, displacing incumbents in usability and safety.
-
-<details>
-<summary>Supporting repos (5)</summary>
-
-
-- [helix-editor/helix](https://github.com/helix-editor/helix)
-
-- [jj-vcs/jj](https://github.com/jj-vcs/jj)
-
-- [pola-rs/polars](https://github.com/pola-rs/polars)
-
-- [nushell/nushell](https://github.com/nushell/nushell)
-
-- [tokio-rs/tokio](https://github.com/tokio-rs/tokio)
-
-
-</details>
-
-
-### End-to-end type safety and API contracts
-
-Tools like tRPC, Directus, and Astro reflect growing demand for frameworks that enforce type safety from database schema to frontend, eliminating runtime contract mismatches and enabling fearless refactoring.
-
-<details>
-<summary>Supporting repos (4)</summary>
-
-
-- [trpc/trpc](https://github.com/trpc/trpc)
-
-- [directus/directus](https://github.com/directus/directus)
-
-- [withastro/astro](https://github.com/withastro/astro)
-
-- [sveltejs/svelte](https://github.com/sveltejs/svelte)
-
-
-</details>
-
-
-### Open-source parity for proprietary infrastructure
-
-Mature self-hosted alternatives (RustDesk, Caddy, Immich, Plane, Cal.com) now offer production-grade reliability with compliance certifications, enabling enterprises to migrate from lock-in without sacrificing features or security.
-
-<details>
-<summary>Supporting repos (5)</summary>
-
-
-- [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
-
-- [caddyserver/caddy](https://github.com/caddyserver/caddy)
-
-- [immich-app/immich](https://github.com/immich-app/immich)
+- [n8n-io/n8n](https://github.com/n8n-io/n8n)
 
 - [makeplane/plane](https://github.com/makeplane/plane)
 
@@ -95,21 +31,75 @@ Mature self-hosted alternatives (RustDesk, Caddy, Immich, Plane, Cal.com) now of
 </details>
 
 
-### AI inference, model serving, and ML observability
+### Credential verification and secret scanning infrastructure
 
-Hugging Face Transformers, Diffusers, and SafeTensors dominate, with emerging focus on safe tensor serialization and reproducible model distribution. Teams are building inference stacks that prioritize model provenance, determinism, and efficient serving.
+Tools like TruffleHog and Nuclei are maturing secret detection, vulnerability scanning, and credential verification into production-grade infrastructure for DevSecOps pipelines and compliance automation.
+
+<details>
+<summary>Supporting repos (3)</summary>
+
+
+- [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog)
+
+- [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)
+
+- [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates)
+
+
+</details>
+
+
+### Rust performance ecosystems and system tooling
+
+Rust continues displacing incumbents in data processing (Polars), linting (Ruff), vector databases (Qdrant), and runtime optimization, driven by safety and performance requirements in AI/ML and infrastructure stacks.
 
 <details>
 <summary>Supporting repos (4)</summary>
 
 
-- [huggingface/transformers](https://github.com/huggingface/transformers)
+- [pola-rs/polars](https://github.com/pola-rs/polars)
 
-- [huggingface/diffusers](https://github.com/huggingface/diffusers)
+- [astral-sh/ruff](https://github.com/astral-sh/ruff)
 
-- [safetensors/safetensors](https://github.com/safetensors/safetensors)
+- [qdrant/qdrant](https://github.com/qdrant/qdrant)
 
-- [perspective-dev/perspective](https://github.com/perspective-dev/perspective)
+- [slint-ui/slint](https://github.com/slint-ui/slint)
+
+
+</details>
+
+
+### Headless CMS and backend abstraction layers
+
+Platforms like Directus and projects emphasizing database-first backend design enable developers to generate APIs, admin panels, and content management from schema without custom backend code.
+
+<details>
+<summary>Supporting repos (3)</summary>
+
+
+- [directus/directus](https://github.com/directus/directus)
+
+- [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus)
+
+- [oven-sh/bun](https://github.com/oven-sh/bun)
+
+
+</details>
+
+
+### Identity and access control infrastructure
+
+Open-source identity platforms (Zitadel, Headscale) and self-hosted networking primitives are enabling enterprises to build zero-trust architecture and federated identity systems without proprietary SaaS dependencies.
+
+<details>
+<summary>Supporting repos (3)</summary>
+
+
+- [zitadel/zitadel](https://github.com/zitadel/zitadel)
+
+- [juanfont/headscale](https://github.com/juanfont/headscale)
+
+- [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
 
 
 </details>
@@ -124,80 +114,80 @@ Hugging Face Transformers, Diffusers, and SafeTensors dominate, with emerging fo
 
 
 
-#### Secrets, certificates, and access control infrastructure
+#### Workflow automation and integration platforms
 
 
-##### Infisical Rotation Policy Simulator
+##### Workflow Execution Replay and Audit Dashboard
 
-Build a CLI that simulates secret rotation policies without executing them live. Users can test cascading updates across dependent applications, preview rollout schedules, and detect conflicts before applying. Export simulation results as a dependency graph showing which services would be affected at each rotation stage.
+Build a lightweight dashboard that captures execution traces from n8n workflow runs, records variable state at each step, and enables reverse playback to inspect intermediate outputs and identify failure points. Export execution snapshots for compliance and debugging.
 
-**Why now:** Teams managing secrets at scale need dry-run capability to prevent cascading failures during rotation; simulation accelerates confidence in complex rotation policies.
+**Why now:** Teams automating critical workflows need post-mortem visibility when integrations fail silently; replay capability accelerates root cause analysis without re-triggering external services.
 
-**Stack hints:** `TypeScript`, `Infisical API`, `yargs`, `node-graph`
-
-
-
-
-
-
-#### Rust for system tools, editors, and data processing
-
-
-##### Rust Editor Plugin Benchmarker
-
-Build a Rust binary that instruments Helix (and other modal editors) to profile plugin initialization time, memory overhead, and keystroke latency impact. Generate a report identifying performance regressions and comparing plugin overhead across editor versions.
-
-**Why now:** Modal editor ecosystems lack standardized performance profiling; developers need data-driven guidance to build efficient plugins that don't degrade core UX.
-
-**Stack hints:** `Rust`, `Helix API`, `criterion`, `serde`
+**Stack hints:** `TypeScript`, `n8n API`, `SQLite`, `React`
 
 
 
 
 
 
-#### End-to-end type safety and API contracts
+#### Credential verification and secret scanning infrastructure
 
 
-##### tRPC Schema Drift Detector
+##### Secret Rotation Dryrun Simulator for DevOps Pipelines
 
-Build a TypeScript CLI that compares tRPC router schemas across git commits and surfaces breaking changes in procedure signatures, input types, or output shapes. Flag deprecated procedures and suggest migration paths for downstream consumers.
+Build a CLI tool that simulates credential rotation across a fleet of services by parsing TruffleHog scan results and mapping credential dependencies. Generate a visual dependency graph showing which services would need updates, detect circular dependencies, and test rotation sequences in isolation.
 
-**Why now:** Type-safe APIs still suffer from silent contract breakage during refactoring; automated schema diffing prevents runtime errors in full-stack systems.
+**Why now:** Teams rotating secrets at scale risk cascading failures; a dry-run simulator identifies conflicts before applying rotations to production infrastructure.
 
-**Stack hints:** `TypeScript`, `tRPC`, `ast-grep`, `git`
-
-
-
-
-
-
-#### Open-source parity for proprietary infrastructure
-
-
-##### Caddy Reverse Proxy Config Auditor
-
-Build a Rust CLI that parses Caddy configuration files and audits for security misconfigurations: weak TLS versions, missing HSTS headers, overly permissive CORS policies, and unencrypted upstream connections. Suggest hardening rules and generate compliance reports.
-
-**Why now:** Self-hosted infrastructure operators lack automated security validation; Caddy config auditing prevents common deployment vulnerabilities before production.
-
-**Stack hints:** `Rust`, `Caddy config parser`, `serde_json`
+**Stack hints:** `Go`, `TruffleHog API`, `Graphviz`, `Cobra`
 
 
 
 
 
 
-#### AI inference, model serving, and ML observability
+#### Rust performance ecosystems and system tooling
 
 
-##### SafeTensors Model Fingerprint Verifier
+##### Polars DataFrame Schema Versioning and Migration CLI
 
-Build a Python CLI that generates cryptographic fingerprints of SafeTensors model files, tracks provenance metadata (source repo, commit, training date), and verifies integrity before loading. Alert on suspicious model modifications and log fingerprints for audit trails.
+Build a Rust CLI that tracks schema changes in Polars dataframes over time, detects breaking changes (column removals, type mismatches), and auto-generates migration scripts. Flag non-backward-compatible transformations and suggest migration strategies.
 
-**Why now:** Teams downloading models from multiple sources need verifiable proof of model authenticity and immutability; fingerprinting prevents model poisoning attacks.
+**Why now:** Data pipelines using Polars suffer from schema drift; a versioning tool prevents silent data loss and downstream processing errors when schemas evolve.
 
-**Stack hints:** `Python`, `safetensors`, `hashlib`, `pydantic`
+**Stack hints:** `Rust`, `Polars`, `Serde`, `Clap`
+
+
+
+
+
+
+#### Headless CMS and backend abstraction layers
+
+
+##### Directus Content Approval Workflow Engine
+
+Build a plugin for Directus that layers multi-stage approval workflows on top of content collections. Define who can edit, review, and publish at each stage, with notifications and rollback capability for rejected changes.
+
+**Why now:** Headless CMS adoption by teams requires governance; a workflow layer enables editorial control without custom backend logic.
+
+**Stack hints:** `TypeScript`, `Directus SDK`, `Vue.js`
+
+
+
+
+
+
+#### Identity and access control infrastructure
+
+
+##### Zitadel Federation Attribute Mapper and Sync
+
+Build a TypeScript utility that maps and syncs user attributes between multiple Zitadel organizations and external identity providers. Handle attribute transformations, conflict resolution, and audit logging for federated identity scenarios.
+
+**Why now:** Enterprises building zero-trust systems need to synchronize identities across federated Zitadel instances; attribute mapping reduces manual provisioning overhead.
+
+**Stack hints:** `TypeScript`, `Zitadel API`, `node-fetch`
 
 
 
@@ -210,80 +200,80 @@ Build a Python CLI that generates cryptographic fingerprints of SafeTensors mode
 
 
 
-#### Secrets, certificates, and access control infrastructure
+#### Workflow automation and integration platforms
 
 
-##### Secret Rotation Dependency Orchestrator
+##### n8n Workflow Cost Attribution and Optimization Analyzer
 
-Build a full-stack service (Go backend, React frontend) that maps dependencies between secrets managed in Infisical, tracks which applications consume each secret, and automates coordinated rotation schedules. Include canary deployment of rotated secrets to test environments before full rollout, with rollback capability and audit logging.
+Build a full-stack system (Node.js + React) that instruments n8n workflows, tracks API call costs to third-party integrations (by step and service), and correlates execution time with cost. Recommend optimizations (batching, caching, rate-limit tuning) and provide cost forecasting.
 
-**Why now:** Enterprise teams with 50+ dependent services need orchestrated secret rotation to prevent cascading outages; a dependency-aware system makes rotation safe and predictable.
+**Why now:** Organizations scaling automation workflows need visibility into integration costs; cost attribution by workflow step enables data-driven optimization decisions.
 
-**Stack hints:** `Go`, `React`, `PostgreSQL`, `Infisical SDK`, `graphviz`
-
-
-
-
-
-
-#### Rust for system tools, editors, and data processing
-
-
-##### Helix Modular Plugin Architecture Testbed
-
-Build a full-stack plugin development framework (Rust + React) that enables developers to write Helix plugins in WebAssembly alongside native Rust modules. Include a visual debugger, hot-reload sandbox, and performance profiler. Enable plugin composition (chaining multiple plugins with data flow) and dependency management.
-
-**Why now:** Helix lacks a mature plugin ecosystem compared to Vim/Neovim; a unified framework with WebAssembly support and modular composition accelerates third-party development.
-
-**Stack hints:** `Rust`, `WebAssembly`, `React`, `Wasmtime`, `Helix API`
+**Stack hints:** `Node.js`, `React`, `PostgreSQL`, `n8n API`, `Chart.js`
 
 
 
 
 
 
-#### End-to-end type safety and API contracts
+#### Credential verification and secret scanning infrastructure
 
 
-##### Full-Stack Type Safety Violation Detector
+##### TruffleHog Finding Remediation Workflow Orchestrator
 
-Build a full-stack linter (Node.js + TypeScript) that tracks type definitions across tRPC routers, database schemas (Prisma/Drizzle), and frontend components. Flag type mismatches, missing serialization handlers, and unsafe JSON coercions. Suggest fixes and provide a visual dependency graph showing which types flow through the system.
+Build a full-stack platform (Go + React) that integrates TruffleHog scan results with incident response workflows. Auto-detect credential type, suggest remediation actions (rotation, revocation, invalidation), trigger n8n workflows for multi-service credential rotation, and track remediation status with audit trails.
 
-**Why now:** Even type-safe stacks suffer from edge-case type violations at integration boundaries; proactive detection prevents runtime surprises in production.
+**Why now:** Teams detecting leaked credentials need coordinated remediation across dependent services; orchestration reduces mean-time-to-remediate and prevents manual coordination errors.
 
-**Stack hints:** `TypeScript`, `tRPC`, `Prisma`, `ESLint`, `ast-grep`
-
-
-
-
-
-
-#### Open-source parity for proprietary infrastructure
-
-
-##### Open-Source Infrastructure Cost vs. SaaS ROI Calculator
-
-Build a full-stack dashboard (Node.js + React) that lets users input their infrastructure topology (self-hosted services like Caddy, RustDesk, Immich, Plane), monitor actual operational costs (compute, storage, bandwidth), and compare against equivalent commercial SaaS pricing. Generate ROI projections over time and identify cost optimization opportunities.
-
-**Why now:** Teams migrating to open-source need transparent ROI justification; a cost tracking tool enables data-driven decisions on self-hosting vs. SaaS trade-offs.
-
-**Stack hints:** `Node.js`, `React`, `PostgreSQL`, `Prometheus`, `Chart.js`
+**Stack hints:** `Go`, `React`, `PostgreSQL`, `TruffleHog API`, `n8n SDK`
 
 
 
 
 
 
-#### AI inference, model serving, and ML observability
+#### Rust performance ecosystems and system tooling
 
 
-##### Model Inference Route Optimizer with Telemetry
+##### Polars Data Quality Monitoring and Drift Detection
 
-Build a Python framework that routes inference requests across multiple Hugging Face models based on query characteristics (text length, domain keywords, task type), collects telemetry on latency and accuracy, and uses bandits algorithms to optimize routing dynamically. Include A/B testing and cost-aware routing to balance accuracy and inference expense.
+Build a Rust-based data profiler that monitors Polars dataframe statistics over time (distributions, cardinality, null rates, outlier counts), detects anomalous deviations, and surfaces data quality issues before they propagate. Include alerting and historical trend visualization.
 
-**Why now:** Teams deploying specialized transformer models need intelligent routing to maximize throughput and minimize cost; adaptive routing learns from live inference patterns.
+**Why now:** High-performance data pipelines using Polars lack built-in quality monitoring; detecting drift early prevents cascading errors in downstream ML systems.
 
-**Stack hints:** `Python`, `FastAPI`, `Hugging Face Transformers`, `Ray`, `Pydantic`
+**Stack hints:** `Rust`, `Polars`, `Arrow`, `Statrs`, `WebAssembly`
+
+
+
+
+
+
+#### Headless CMS and backend abstraction layers
+
+
+##### Directus Multi-Tenant Isolation and Schema Templating
+
+Build a TypeScript extension for Directus that enables schema templating and multi-tenant isolation, allowing SaaS applications to provision isolated content backends for each customer. Include tenant-scoped permission models, usage quotas, and automated schema versioning.
+
+**Why now:** SaaS platforms adopting Directus need multi-tenant safety; a templating system eliminates manual schema provisioning and enforces isolation boundaries.
+
+**Stack hints:** `TypeScript`, `Directus SDK`, `PostgreSQL`, `Prisma`
+
+
+
+
+
+
+#### Identity and access control infrastructure
+
+
+##### Zero-Trust Access Token Lifecycle Manager
+
+Build a full-stack system (Go + React) layered on Zitadel that manages short-lived access tokens across distributed services, enforces token rotation policies, and tracks token lineage (which principals issued tokens to which services). Include anomaly detection for suspicious token usage patterns.
+
+**Why now:** Zero-trust architecture requires granular token lifecycle control; centralized management prevents token compromise and enables real-time revocation.
+
+**Stack hints:** `Go`, `React`, `PostgreSQL`, `Zitadel API`, `gRPC`
 
 
 
@@ -296,67 +286,80 @@ Build a Python framework that routes inference requests across multiple Hugging 
 
 
 
-#### Secrets, certificates, and access control infrastructure
+#### Workflow automation and integration platforms
 
 
-##### Enterprise Secret Compliance and Audit Framework
+##### Enterprise Workflow Governance and Compliance Framework
 
-Build a comprehensive compliance platform (TypeScript/Go, React frontend) layered on Infisical that tracks secret access patterns, enforces rotation compliance (SOC 2, FedRAMP, HIPAA standards), and generates audit reports. Integrate with identity providers for RBAC, detect suspicious access patterns using anomaly detection, and support policy-as-code for secret lifecycle governance.
+Build a comprehensive compliance layer (TypeScript/Go backend, React frontend) for n8n that enforces workflow approval gates, audit logging, and regulatory compliance (SOC 2, HIPAA, FedRAMP). Include policy-as-code for workflow constraints, automatic compliance scoring, and drift detection for unapproved workflow modifications.
 
-**Why now:** Self-hosted secret management requires compliance visibility; a unified audit and policy framework enables enterprises to adopt Infisical without vendor compliance verification.
+**Why now:** Enterprises automating sensitive workflows require compliance verification without manually auditing; a governance framework enables regulatory adoption at scale.
 
-**Stack hints:** `TypeScript`, `React`, `PostgreSQL`, `Infisical SDK`, `scikit-learn`
-
-
-
-
-
-
-#### Rust for system tools, editors, and data processing
-
-
-##### Distributed Nushell Orchestration Framework
-
-Build a full-stack system (Rust backend with egui/slint frontend) that enables orchestration of Nushell scripts across SSH-accessible hosts with real-time output aggregation, structured error handling, and dependency management. Support script composition, parameterized execution, and execution history replay. Include a visual DAG builder for complex multi-host workflows and automatic parallelization.
-
-**Why now:** Nushell's structured data model enables sophisticated automation; a distributed orchestration layer unlocks infrastructure-as-code scenarios without deploying separate agents.
-
-**Stack hints:** `Rust`, `Nushell`, `egui`, `ssh2-rs`, `tokio`
+**Stack hints:** `TypeScript`, `Go`, `React`, `PostgreSQL`, `n8n API`, `CEL`
 
 
 
 
 
 
+#### Credential verification and secret scanning infrastructure
 
 
+##### Distributed Credential Supply Chain Attestation Platform
 
-#### Open-source parity for proprietary infrastructure
+Build an end-to-end platform (Go backend, React frontend) that generates cryptographically signed attestations for credential rotation events, integrates TruffleHog leak detection with COSE signing, and enables downstream services to verify credential provenance without trusting intermediaries. Support SLSA compliance and reproducible rotation verification.
 
+**Why now:** Zero-trust systems require proof of credential rotation completeness; attestation enables services to verify that secrets were rotated by authorized actors without trusting a central log.
 
-##### Zero-Trust Supply Chain Attestation and Verification Platform
-
-Build an end-to-end platform (Go backend, React frontend) that generates cryptographically signed attestations for build artifacts, integrating SLSA framework compliance, SBOM generation, and vulnerability scanning. Enable downstream consumers (developers, CI/CD systems) to verify artifact provenance without trusting package registries. Support COSE signing, in-toto, and reproducible build verification.
-
-**Why now:** Enterprises require verifiable proof of artifact origin and security posture to meet zero-trust standards; open-source tooling (SBOM, signing, scanning) now enables this without proprietary solutions.
-
-**Stack hints:** `Go`, `React`, `COSE`, `Protocol Buffers`, `PostgreSQL`, `gRPC`
+**Stack hints:** `Go`, `React`, `COSE`, `Protocol Buffers`, `TruffleHog API`, `PostgreSQL`
 
 
 
 
 
 
-#### AI inference, model serving, and ML observability
+#### Rust performance ecosystems and system tooling
 
 
-##### Semantic Search Quality Monitoring and Drift Detection System
+##### Rust-Native OLAP Analytics Platform with Polars
 
-Build a full-stack system (Python backend, React frontend) that monitors vector indices (Weaviate, Milvus, ChromaDB) for semantic drift, stale embeddings, and retrieval quality degradation. Trigger alerts when precision/recall fall below thresholds and suggest reindexing or fine-tuning strategies. Track embedding staleness and provide visualizations of semantic similarity distributions over time.
+Build a full-stack OLAP analytics engine (Rust backend with Arrow/Polars, React frontend) that ingests structured data, enables SQL queries compiled to Polars dataframe operations, and provides interactive visualizations. Optimize for sub-second queries on gigabyte-scale datasets and support incremental updates without full recomputation.
 
-**Why now:** Production RAG systems suffer silent quality degradation as embeddings age; proactive monitoring prevents hallucinations and maintains retrieval reliability without manual inspection.
+**Why now:** Rust's performance advantages in data processing enable analytics platforms that compete with commercial OLAP databases; building a full stack demonstrates why performance-critical tooling is shifting to Rust.
 
-**Stack hints:** `Python`, `FastAPI`, `React`, `Weaviate SDK`, `sentence-transformers`, `PostgreSQL`, `WebSocket`
+**Stack hints:** `Rust`, `Polars`, `Arrow`, `DataFusion`, `React`, `WebAssembly`
+
+
+
+
+
+
+#### Headless CMS and backend abstraction layers
+
+
+##### Headless CMS Multi-Version Content Management with Directus
+
+Build a full-stack extension platform (TypeScript + React) for Directus that enables versioning, branching, and merging of content collections (similar to Git workflows). Support preview environments, scheduled publications, rollback to previous versions, and collaborative editing with conflict resolution.
+
+**Why now:** Content teams adopting headless CMS need familiar Git-like workflows; a versioning system enables safe experimentation and audit trails without forking databases.
+
+**Stack hints:** `TypeScript`, `React`, `Directus SDK`, `PostgreSQL`, `simple-git`
+
+
+
+
+
+
+#### Identity and access control infrastructure
+
+
+##### Federated Identity and Access Mesh for Microservices
+
+Build a full-stack service mesh authentication layer (Rust daemon + Go control plane + React dashboard) that uses Zitadel for identity, enforces fine-grained access policies between microservices, and provides real-time audit logs of all service-to-service interactions. Enable automatic certificate rotation and anomaly detection for suspicious access patterns.
+
+**Why now:** Zero-trust architecture at scale requires coordination across hundreds of service-to-service connections; a unified mesh prevents lateral movement and enables compliance visibility.
+
+**Stack hints:** `Rust`, `Go`, `React`, `Zitadel API`, `mTLS`, `Protocol Buffers`, `PostgreSQL`
 
 
 
@@ -376,4 +379,4 @@ See [ABOUT.md](ABOUT.md) for full methodology details.
 
 ---
 
-*Generated 2026-12-06 19:56 UTC · commit `4fb2742`*
+*Generated 2026-12-14 03:23 UTC · commit `007df04`*

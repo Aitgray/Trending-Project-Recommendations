@@ -1,33 +1,54 @@
 {
   "week_of": "2026-12-20",
   "window_dates": [
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
   ],
   "repos": [
     {
-      "full_name": "rustdesk/rustdesk",
-      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-      "language": "Rust",
-      "url": "https://github.com/rustdesk/rustdesk",
+      "full_name": "immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "url": "https://github.com/immich-app/immich",
       "days_trending": 6,
-      "cumulative_stars_in_window": 1469,
-      "peak_daily_stars": 278,
-      "persistence_score": 43.75810607863669
+      "cumulative_stars_in_window": 1269,
+      "peak_daily_stars": 684,
+      "persistence_score": 42.880633076715824
     },
     {
-      "full_name": "n8n-io/n8n",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "language": "TypeScript",
-      "url": "https://github.com/n8n-io/n8n",
+      "full_name": "sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "language": "JavaScript",
+      "url": "https://github.com/sveltejs/svelte",
+      "days_trending": 7,
+      "cumulative_stars_in_window": 209,
+      "peak_daily_stars": 46,
+      "persistence_score": 37.42975271502228
+    },
+    {
+      "full_name": "axios/axios",
+      "description": "Promise based HTTP client for the browser and node.js",
+      "language": "JavaScript",
+      "url": "https://github.com/axios/axios",
+      "days_trending": 7,
+      "cumulative_stars_in_window": 174,
+      "peak_daily_stars": 36,
+      "persistence_score": 36.1535018174646
+    },
+    {
+      "full_name": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "url": "https://github.com/aquasecurity/trivy",
       "days_trending": 5,
-      "cumulative_stars_in_window": 730,
-      "peak_daily_stars": 192,
-      "persistence_score": 32.97206729874889
+      "cumulative_stars_in_window": 1039,
+      "peak_daily_stars": 366,
+      "persistence_score": 34.73487996067709
     },
     {
       "full_name": "trufflesecurity/trufflehog",
@@ -35,9 +56,49 @@
       "language": "Go",
       "url": "https://github.com/trufflesecurity/trufflehog",
       "days_trending": 6,
-      "cumulative_stars_in_window": 143,
-      "peak_daily_stars": 28,
-      "persistence_score": 29.818879797456006
+      "cumulative_stars_in_window": 204,
+      "peak_daily_stars": 68,
+      "persistence_score": 31.93805987483045
+    },
+    {
+      "full_name": "astral-sh/ruff",
+      "description": "An extremely fast Python linter and code formatter, written in Rust.",
+      "language": "Rust",
+      "url": "https://github.com/astral-sh/ruff",
+      "days_trending": 6,
+      "cumulative_stars_in_window": 191,
+      "peak_daily_stars": 46,
+      "persistence_score": 31.54497223216669
+    },
+    {
+      "full_name": "meshery/meshery",
+      "description": "Meshery, the cloud native manager",
+      "language": "Go",
+      "url": "https://github.com/meshery/meshery",
+      "days_trending": 7,
+      "cumulative_stars_in_window": 86,
+      "peak_daily_stars": 20,
+      "persistence_score": 31.261356830582088
+    },
+    {
+      "full_name": "sundowndev/phoneinfoga",
+      "description": "Information gathering framework for phone numbers",
+      "language": "Go",
+      "url": "https://github.com/sundowndev/phoneinfoga",
+      "days_trending": 6,
+      "cumulative_stars_in_window": 158,
+      "peak_daily_stars": 50,
+      "persistence_score": 30.41342521332139
+    },
+    {
+      "full_name": "tailscale/tailscale",
+      "description": "The easiest, most secure way to use WireGuard and 2FA.",
+      "language": "Go",
+      "url": "https://github.com/tailscale/tailscale",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 425,
+      "peak_daily_stars": 97,
+      "persistence_score": 30.272196731346853
     },
     {
       "full_name": "microsoft/playwright",
@@ -45,49 +106,39 @@
       "language": "TypeScript",
       "url": "https://github.com/microsoft/playwright",
       "days_trending": 5,
-      "cumulative_stars_in_window": 360,
-      "peak_daily_stars": 96,
-      "persistence_score": 29.444389791664403
+      "cumulative_stars_in_window": 409,
+      "peak_daily_stars": 99,
+      "persistence_score": 30.080785798491767
     },
     {
-      "full_name": "slint-ui/slint",
-      "description": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
+      "full_name": "emilk/egui",
+      "description": "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native",
       "language": "Rust",
-      "url": "https://github.com/slint-ui/slint",
+      "url": "https://github.com/emilk/egui",
       "days_trending": 6,
-      "cumulative_stars_in_window": 134,
-      "peak_daily_stars": 35,
-      "persistence_score": 29.43164867063058
+      "cumulative_stars_in_window": 129,
+      "peak_daily_stars": 30,
+      "persistence_score": 29.20520670273349
     },
     {
-      "full_name": "donnemartin/system-design-primer",
-      "description": "Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.",
-      "language": "Python",
-      "url": "https://github.com/donnemartin/system-design-primer",
-      "days_trending": 4,
-      "cumulative_stars_in_window": 538,
-      "peak_daily_stars": 146,
-      "persistence_score": 25.15886228363599
-    },
-    {
-      "full_name": "projectdiscovery/nuclei-templates",
-      "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
-      "language": "JavaScript",
-      "url": "https://github.com/projectdiscovery/nuclei-templates",
+      "full_name": "nushell/nushell",
+      "description": "A new type of shell",
+      "language": "Rust",
+      "url": "https://github.com/nushell/nushell",
       "days_trending": 6,
-      "cumulative_stars_in_window": 63,
-      "peak_daily_stars": 22,
-      "persistence_score": 24.953298500158027
+      "cumulative_stars_in_window": 96,
+      "peak_daily_stars": 20,
+      "persistence_score": 27.448265871020297
     },
     {
-      "full_name": "calcom/cal.diy",
-      "description": "Scheduling infrastructure for absolutely everyone.",
-      "language": "TypeScript",
-      "url": "https://github.com/calcom/cal.diy",
-      "days_trending": 5,
-      "cumulative_stars_in_window": 142,
-      "peak_daily_stars": 36,
-      "persistence_score": 24.814223151299537
+      "full_name": "windmill-labs/windmill",
+      "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
+      "language": "Rust",
+      "url": "https://github.com/windmill-labs/windmill",
+      "days_trending": 6,
+      "cumulative_stars_in_window": 80,
+      "peak_daily_stars": 17,
+      "persistence_score": 26.366694928034633
     },
     {
       "full_name": "oven-sh/bun",
@@ -95,119 +146,89 @@
       "language": "Rust",
       "url": "https://github.com/oven-sh/bun",
       "days_trending": 5,
-      "cumulative_stars_in_window": 127,
-      "peak_daily_stars": 39,
-      "persistence_score": 24.260151319598084
+      "cumulative_stars_in_window": 178,
+      "peak_daily_stars": 62,
+      "persistence_score": 25.936929029203775
     },
     {
-      "full_name": "WordPress/openverse",
-      "description": "Openverse is a search engine for openly-licensed media. This monorepo includes all application code.",
-      "language": "Python",
-      "url": "https://github.com/WordPress/openverse",
-      "days_trending": 5,
-      "cumulative_stars_in_window": 112,
-      "peak_daily_stars": 39,
-      "persistence_score": 23.636939093561704
-    },
-    {
-      "full_name": "sundowndev/phoneinfoga",
-      "description": "Information gathering framework for phone numbers",
-      "language": "Go",
-      "url": "https://github.com/sundowndev/phoneinfoga",
-      "days_trending": 5,
-      "cumulative_stars_in_window": 97,
-      "peak_daily_stars": 25,
-      "persistence_score": 22.92483739335286
-    },
-    {
-      "full_name": "microsoft/Web-Dev-For-Beginners",
-      "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
-      "language": "JavaScript",
-      "url": "https://github.com/microsoft/Web-Dev-For-Beginners",
-      "days_trending": 5,
-      "cumulative_stars_in_window": 95,
-      "peak_daily_stars": 27,
-      "persistence_score": 22.82174095733918
-    },
-    {
-      "full_name": "datahub-project/datahub",
-      "description": "The Context Platform for your Data and AI Stack",
-      "language": "Python",
-      "url": "https://github.com/datahub-project/datahub",
-      "days_trending": 6,
-      "cumulative_stars_in_window": 43,
-      "peak_daily_stars": 15,
-      "persistence_score": 22.705137803509565
-    },
-    {
-      "full_name": "DioxusLabs/dioxus",
-      "description": "Fullstack app framework for web, desktop, and mobile.",
-      "language": "Rust",
-      "url": "https://github.com/DioxusLabs/dioxus",
-      "days_trending": 5,
-      "cumulative_stars_in_window": 91,
-      "peak_daily_stars": 27,
-      "persistence_score": 22.608942885245202
-    },
-    {
-      "full_name": "NVIDIA/Megatron-LM",
-      "description": "Ongoing research training transformer models at scale",
-      "language": "Python",
-      "url": "https://github.com/NVIDIA/Megatron-LM",
-      "days_trending": 5,
-      "cumulative_stars_in_window": 87,
-      "peak_daily_stars": 44,
-      "persistence_score": 22.386684072391034
-    },
-    {
-      "full_name": "makeplane/plane",
-      "description": "\ud83d\udd25\ud83d\udd25\ud83d\udd25 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
+      "full_name": "nestjs/nest",
+      "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems \ud83d\ude80",
       "language": "TypeScript",
-      "url": "https://github.com/makeplane/plane",
+      "url": "https://github.com/nestjs/nest",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 133,
+      "peak_daily_stars": 42,
+      "persistence_score": 24.489198999754556
+    },
+    {
+      "full_name": "wagtail/wagtail",
+      "description": "A Django content management system focused on flexibility and user experience",
+      "language": "Python",
+      "url": "https://github.com/wagtail/wagtail",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 132,
+      "peak_daily_stars": 33,
+      "persistence_score": 24.45174564110877
+    },
+    {
+      "full_name": "laurent22/joplin",
+      "description": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
+      "language": "TypeScript",
+      "url": "https://github.com/laurent22/joplin",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 113,
+      "peak_daily_stars": 28,
+      "persistence_score": 23.68099224197248
+    },
+    {
+      "full_name": "tokio-rs/tokio",
+      "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
+      "language": "Rust",
+      "url": "https://github.com/tokio-rs/tokio",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 106,
+      "peak_daily_stars": 32,
+      "persistence_score": 23.36414417230953
+    },
+    {
+      "full_name": "poteto/hiring-without-whiteboards",
+      "description": "\u2b50\ufe0f Companies that don't have a broken hiring process",
+      "language": "JavaScript",
+      "url": "https://github.com/poteto/hiring-without-whiteboards",
       "days_trending": 4,
       "cumulative_stars_in_window": 264,
-      "peak_daily_stars": 95,
+      "peak_daily_stars": 91,
       "persistence_score": 22.318919303944888
     },
     {
-      "full_name": "Z4nzu/hackingtool",
-      "description": "ALL IN ONE Hacking Tool For Hackers",
-      "language": "Python",
-      "url": "https://github.com/Z4nzu/hackingtool",
-      "days_trending": 4,
-      "cumulative_stars_in_window": 218,
-      "peak_daily_stars": 73,
-      "persistence_score": 21.556286919266004
-    },
-    {
-      "full_name": "d2lang/d2",
-      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
-      "language": "Go",
-      "url": "https://github.com/d2lang/d2",
+      "full_name": "trpc/trpc",
+      "description": "\ud83e\uddd9\u200d\u2640\ufe0f Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
+      "language": "TypeScript",
+      "url": "https://github.com/trpc/trpc",
       "days_trending": 5,
-      "cumulative_stars_in_window": 70,
-      "peak_daily_stars": 23,
-      "persistence_score": 21.313399385206576
+      "cumulative_stars_in_window": 74,
+      "peak_daily_stars": 28,
+      "persistence_score": 21.58744056768155
     },
     {
-      "full_name": "paperswithbacktest/awesome-systematic-trading",
-      "description": "A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.",
-      "language": "Python",
-      "url": "https://github.com/paperswithbacktest/awesome-systematic-trading",
+      "full_name": "lencx/ChatGPT",
+      "description": "\u2744\ufe0f ChatGPT Desktop Application (Mac, Windows and Linux)",
+      "language": "Rust",
+      "url": "https://github.com/lencx/ChatGPT",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 73,
+      "peak_daily_stars": 18,
+      "persistence_score": 21.52032546602085
+    },
+    {
+      "full_name": "nautechsystems/nautilus_trader",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
+      "language": "Rust",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
       "days_trending": 4,
-      "cumulative_stars_in_window": 177,
-      "peak_daily_stars": 57,
-      "persistence_score": 20.72713420116834
-    },
-    {
-      "full_name": "marcelscruz/public-apis",
-      "description": "A collaborative list of public APIs for developers",
-      "language": "JavaScript",
-      "url": "https://github.com/marcelscruz/public-apis",
-      "days_trending": 6,
-      "cumulative_stars_in_window": 30,
-      "peak_daily_stars": 8,
-      "persistence_score": 20.60392322691088
+      "cumulative_stars_in_window": 172,
+      "peak_daily_stars": 56,
+      "persistence_score": 20.613166377991117
     },
     {
       "full_name": "yt-dlp/yt-dlp",
@@ -215,69 +236,29 @@
       "language": "Python",
       "url": "https://github.com/yt-dlp/yt-dlp",
       "days_trending": 3,
-      "cumulative_stars_in_window": 906,
-      "peak_daily_stars": 329,
-      "persistence_score": 20.430427350345408
+      "cumulative_stars_in_window": 903,
+      "peak_daily_stars": 311,
+      "persistence_score": 20.42048808117653
     },
     {
-      "full_name": "hrydgard/ppsspp",
-      "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord athttps://discord.gg/5NJB6dDor just send pull requests / issues.",
-      "language": "C++",
-      "url": "https://github.com/hrydgard/ppsspp",
-      "days_trending": 4,
-      "cumulative_stars_in_window": 154,
-      "peak_daily_stars": 45,
-      "persistence_score": 20.173700467676987
-    },
-    {
-      "full_name": "axios/axios",
-      "description": "Promise based HTTP client for the browser and node.js",
-      "language": "JavaScript",
-      "url": "https://github.com/axios/axios",
-      "days_trending": 5,
-      "cumulative_stars_in_window": 55,
-      "peak_daily_stars": 21,
-      "persistence_score": 20.12675845367575
-    },
-    {
-      "full_name": "vinta/awesome-python",
-      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "full_name": "microsoft/qlib",
+      "description": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped withhttps://github.com/microsoft/RD-Agentto automate R&D process.",
       "language": "Python",
-      "url": "https://github.com/vinta/awesome-python",
-      "days_trending": 3,
-      "cumulative_stars_in_window": 798,
-      "peak_daily_stars": 295,
-      "persistence_score": 20.050082837298824
-    },
-    {
-      "full_name": "projectdiscovery/nuclei",
-      "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
-      "language": "Go",
-      "url": "https://github.com/projectdiscovery/nuclei",
+      "url": "https://github.com/microsoft/qlib",
       "days_trending": 4,
-      "cumulative_stars_in_window": 114,
-      "peak_daily_stars": 35,
-      "persistence_score": 18.979728513453
+      "cumulative_stars_in_window": 142,
+      "peak_daily_stars": 41,
+      "persistence_score": 19.851378521039628
     },
     {
-      "full_name": "astral-sh/ruff",
-      "description": "An extremely fast Python linter and code formatter, written in Rust.",
+      "full_name": "rustdesk/rustdesk",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
-      "url": "https://github.com/astral-sh/ruff",
-      "days_trending": 4,
-      "cumulative_stars_in_window": 113,
-      "peak_daily_stars": 58,
-      "persistence_score": 18.944793793577983
-    },
-    {
-      "full_name": "GopeedLab/gopeed",
-      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
-      "language": "Go",
-      "url": "https://github.com/GopeedLab/gopeed",
+      "url": "https://github.com/rustdesk/rustdesk",
       "days_trending": 3,
-      "cumulative_stars_in_window": 434,
-      "peak_daily_stars": 179,
-      "persistence_score": 18.22603809326605
+      "cumulative_stars_in_window": 707,
+      "peak_daily_stars": 244,
+      "persistence_score": 19.687332281081158
     },
     {
       "full_name": "mui/material-ui",
@@ -285,39 +266,49 @@
       "language": "JavaScript",
       "url": "https://github.com/mui/material-ui",
       "days_trending": 5,
-      "cumulative_stars_in_window": 36,
-      "peak_daily_stars": 10,
-      "persistence_score": 18.05458956322112
+      "cumulative_stars_in_window": 46,
+      "peak_daily_stars": 14,
+      "persistence_score": 19.250738008550293
     },
     {
-      "full_name": "laurent22/joplin",
-      "description": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
+      "full_name": "docker/compose",
+      "description": "Define and run multi-container applications with Docker",
+      "language": "Go",
+      "url": "https://github.com/docker/compose",
+      "days_trending": 4,
+      "cumulative_stars_in_window": 122,
+      "peak_daily_stars": 36,
+      "persistence_score": 19.24873742148967
+    },
+    {
+      "full_name": "dgtlmoon/changedetection.io",
+      "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring\u2014 MCP included! all for free or enjoy our SaaS plan!",
+      "language": "Python",
+      "url": "https://github.com/dgtlmoon/changedetection.io",
+      "days_trending": 4,
+      "cumulative_stars_in_window": 111,
+      "peak_daily_stars": 36,
+      "persistence_score": 18.873995485180377
+    },
+    {
+      "full_name": "withastro/astro",
+      "description": "The web framework for content-driven websites.",
       "language": "TypeScript",
-      "url": "https://github.com/laurent22/joplin",
+      "url": "https://github.com/withastro/astro",
       "days_trending": 4,
-      "cumulative_stars_in_window": 89,
-      "peak_daily_stars": 24,
-      "persistence_score": 17.99923868132106
+      "cumulative_stars_in_window": 108,
+      "peak_daily_stars": 35,
+      "persistence_score": 18.765391528916574
     },
     {
-      "full_name": "Eugeny/tabby",
-      "description": "A terminal for a more modern age",
+      "full_name": "vuejs/core",
+      "description": "\ud83d\udd96 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
       "language": "TypeScript",
-      "url": "https://github.com/Eugeny/tabby",
+      "url": "https://github.com/vuejs/core",
       "days_trending": 4,
-      "cumulative_stars_in_window": 86,
-      "peak_daily_stars": 28,
-      "persistence_score": 17.863632474618335
-    },
-    {
-      "full_name": "qdrant/qdrant",
-      "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloudhttps://cloud.qdrant.io/",
-      "language": "Rust",
-      "url": "https://github.com/qdrant/qdrant",
-      "days_trending": 4,
-      "cumulative_stars_in_window": 86,
-      "peak_daily_stars": 27,
-      "persistence_score": 17.863632474618335
+      "cumulative_stars_in_window": 107,
+      "peak_daily_stars": 40,
+      "persistence_score": 18.72852490849688
     },
     {
       "full_name": "fastify/fastify",
@@ -325,19 +316,49 @@
       "language": "JavaScript",
       "url": "https://github.com/fastify/fastify",
       "days_trending": 5,
-      "cumulative_stars_in_window": 31,
-      "peak_daily_stars": 11,
-      "persistence_score": 17.328679513998633
+      "cumulative_stars_in_window": 41,
+      "peak_daily_stars": 15,
+      "persistence_score": 18.68834809141684
     },
     {
-      "full_name": "aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "language": "Go",
-      "url": "https://github.com/aquasecurity/trivy",
+      "full_name": "lance-format/lance",
+      "description": "Open Lakehouse Format for Multimodal AI. Convert from Parquet in 2 lines of code for 100x faster random access, vector index, and data versioning. Compatible with Pandas, DuckDB, Polars, Pyarrow, and PyTorch with more integrations coming..",
+      "language": "Rust",
+      "url": "https://github.com/lance-format/lance",
+      "days_trending": 6,
+      "cumulative_stars_in_window": 21,
+      "peak_daily_stars": 6,
+      "persistence_score": 18.546254720149896
+    },
+    {
+      "full_name": "ajeetdsouza/zoxide",
+      "description": "A smarter cd command. Supports all major shells.",
+      "language": "Rust",
+      "url": "https://github.com/ajeetdsouza/zoxide",
       "days_trending": 4,
-      "cumulative_stars_in_window": 74,
-      "peak_daily_stars": 21,
-      "persistence_score": 17.26995245414524
+      "cumulative_stars_in_window": 100,
+      "peak_daily_stars": 30,
+      "persistence_score": 18.46048206736504
+    },
+    {
+      "full_name": "GoogleChrome/lighthouse",
+      "description": "Automated auditing, performance metrics, and best practices for the web.",
+      "language": "JavaScript",
+      "url": "https://github.com/GoogleChrome/lighthouse",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 39,
+      "peak_daily_stars": 11,
+      "persistence_score": 18.44439727056968
+    },
+    {
+      "full_name": "rclone/rclone",
+      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+      "language": "Go",
+      "url": "https://github.com/rclone/rclone",
+      "days_trending": 4,
+      "cumulative_stars_in_window": 98,
+      "peak_daily_stars": 29,
+      "persistence_score": 18.38047940053836
     },
     {
       "full_name": "servo/servo",
@@ -345,69 +366,49 @@
       "language": "Rust",
       "url": "https://github.com/servo/servo",
       "days_trending": 4,
-      "cumulative_stars_in_window": 71,
-      "peak_daily_stars": 21,
-      "persistence_score": 17.10666447606422
+      "cumulative_stars_in_window": 96,
+      "peak_daily_stars": 33,
+      "persistence_score": 18.29884391401353
     },
     {
-      "full_name": "jj-vcs/jj",
-      "description": "A Git-compatible VCS that is both simple and powerful",
-      "language": "Rust",
-      "url": "https://github.com/jj-vcs/jj",
-      "days_trending": 4,
-      "cumulative_stars_in_window": 67,
-      "peak_daily_stars": 20,
-      "persistence_score": 16.878030820704428
-    },
-    {
-      "full_name": "zitadel/zitadel",
-      "description": "ZITADEL - Identity infrastructure, simplified for\u00a0you.",
-      "language": "Go",
-      "url": "https://github.com/zitadel/zitadel",
-      "days_trending": 4,
-      "cumulative_stars_in_window": 59,
-      "peak_daily_stars": 20,
-      "persistence_score": 16.3773782488884
-    },
-    {
-      "full_name": "balena-io/etcher",
-      "description": "Flash OS images to SD cards & USB drives, safely and easily.",
+      "full_name": "Expensify/App",
+      "description": "Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat. Help us build the next generation of Expensify by sharing feedback and contributing to the code.",
       "language": "TypeScript",
-      "url": "https://github.com/balena-io/etcher",
-      "days_trending": 4,
-      "cumulative_stars_in_window": 54,
-      "peak_daily_stars": 17,
-      "persistence_score": 16.029332740929885
-    },
-    {
-      "full_name": "directus/directus",
-      "description": "The flexible backend for all your projects \ud83d\udc30 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
-      "language": "TypeScript",
-      "url": "https://github.com/directus/directus",
-      "days_trending": 3,
-      "cumulative_stars_in_window": 189,
-      "peak_daily_stars": 179,
-      "persistence_score": 15.74107221648146
-    },
-    {
-      "full_name": "juanfont/headscale",
-      "description": "An open source, self-hosted implementation of the Tailscale control server",
-      "language": "Go",
-      "url": "https://github.com/juanfont/headscale",
-      "days_trending": 3,
-      "cumulative_stars_in_window": 179,
-      "peak_daily_stars": 65,
-      "persistence_score": 15.578870552670631
-    },
-    {
-      "full_name": "pola-rs/polars",
-      "description": "Extremely fast Query Engine for DataFrames, written in Rust",
-      "language": "Rust",
-      "url": "https://github.com/pola-rs/polars",
-      "days_trending": 4,
-      "cumulative_stars_in_window": 48,
+      "url": "https://github.com/Expensify/App",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 37,
       "peak_daily_stars": 13,
-      "persistence_score": 15.567281192442506
+      "persistence_score": 18.18793079863193
+    },
+    {
+      "full_name": "n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "url": "https://github.com/n8n-io/n8n",
+      "days_trending": 3,
+      "cumulative_stars_in_window": 377,
+      "peak_daily_stars": 137,
+      "persistence_score": 17.804682586858764
+    },
+    {
+      "full_name": "projectdiscovery/nuclei-templates",
+      "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
+      "language": "JavaScript",
+      "url": "https://github.com/projectdiscovery/nuclei-templates",
+      "days_trending": 5,
+      "cumulative_stars_in_window": 34,
+      "peak_daily_stars": 10,
+      "persistence_score": 17.776740307447067
+    },
+    {
+      "full_name": "ripienaar/free-for-dev",
+      "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+      "language": "HTML",
+      "url": "https://github.com/ripienaar/free-for-dev",
+      "days_trending": 3,
+      "cumulative_stars_in_window": 351,
+      "peak_daily_stars": 148,
+      "persistence_score": 17.59089352679429
     }
   ]
 }
